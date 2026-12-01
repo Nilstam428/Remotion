@@ -13,7 +13,7 @@ interface Scene {
   vo: { file: string; offset_frames: number; duration_frames: number } | null;
   sfx_cues: Cue[]; captions: { mode: "on" | "off" | "partial"; hide_words: number[] };
   accent: string; bg_intensity: number;
-  reel?: { layout: string; chapter?: string; content?: { type: string; src?: string; background?: string; items?: { src: string; at_word?: number }[] }; presenter?: { src: string } | null; highlight_words?: number[] };
+  reel?: { layout: string; visual_mode?: string; chapter?: string; content?: { type: string; src?: string; background?: string; items?: { src: string; at_word?: number }[] }; presenter?: { src: string } | null; highlight_words?: number[] };
 }
 interface Timing { segments: { id: string; durationInFrames: number; words: { text: string; start: number }[] }[] }
 
@@ -39,6 +39,10 @@ for (const s of plan) {
   if (s.reel) {
     const r = s.reel;
     if (!["intro", "main", "outro"].includes(r.layout)) errors.push(`${s.scene_id}: bad reel.layout ${r.layout}`);
+    if (r.visual_mode !== undefined && !["circle", "editorial", "comparison", "cinematic", "ui"].includes(r.visual_mode)) errors.push(`${s.scene_id}: unknown visual_mode ${r.visual_mode}`);
+    if (r.visual_mode && r.layout !== "main") errors.push(`${s.scene_id}: visual_mode is only for main scenes`);
+    if (r.visual_mode === "comparison" && (r.content?.type !== "carousel" || r.content.items?.length !== 2)) errors.push(`${s.scene_id}: comparison needs exactly two carousel items`);
+    if ((r.visual_mode === "cinematic" || r.visual_mode === "ui") && r.content?.type !== "image") errors.push(`${s.scene_id}: visual_mode ${r.visual_mode} requires image content`);
     if (r.content?.type === "video") errors.push(`${s.scene_id}: video is not allowed in the round window — use an image (Ken Burns) or a carousel`);
     if (r.layout === "main" && (!r.chapter || !brand.chapters.includes(r.chapter))) errors.push(`${s.scene_id}: reel.chapter "${r.chapter}" not in brand.chapters`);
     const files = [r.content?.src, r.content?.background, r.presenter?.src, ...(r.content?.items ?? []).map((i) => i.src)].filter((f): f is string => !!f);
