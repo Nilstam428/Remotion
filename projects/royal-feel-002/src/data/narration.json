@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "voice": "master",
+  "segments": [
+    {
+      "id": "SC01",
+      "text": "Yeh interior aakhir kisne kiya?",
+      "tts": "Yeh interior aakhir kisne kiya?"
+    },
+    {
+      "id": "SC02",
+      "text": "Is Diwali, poori family ghar aayi... aur sab dekhte reh gaye.",
+      "tts": "Is Diwali, poori family ghar aayi... aur sab dekhte reh gaye."
+    },
+    {
+      "id": "SC03",
+      "text": "Ek saal pehle yahi ghar bilkul simple tha. Plain deewarein, purane cabinets.",
+      "tts": "Ek saal pehle yahi ghar bilkul simple tha. Plain deewarein, purane cabinets."
+    },
+    {
+      "id": "SC04",
+      "text": "Phir humne chuna Royal Feel Laminate.",
+      "tts": "Phir humne chuna Royal Feel Laminate."
+    },
+    {
+      "id": "SC05",
+      "text": "Living room mein wooden, kitchen mein high gloss, bedroom mein marble.",
+      "tts": "Living room mein wooden, kitchen mein high gloss, bedroom mein marble."
+    },
+    {
+      "id": "SC06",
+      "text": "Aur saal bhar baad bhi wahi chamak. Na paani ka nishaan, na koi scratch.",
+      "tts": "Aur saal bhar baad bhi wahi chamak. Na paani ka nishaan, na koi scratch."
+    },
+    {
+      "id": "SC07",
+      "text": "Ab har mehmaan ka ek hi sawaal: yeh laminate kahaan se liya?",
+      "tts": "Ab har mehmaan ka ek hi sawaal: yeh laminate kahaan se liya?"
+    },
+    {
+      "id": "SC08",
+      "text": "Jawaab hai Royal Feel. Experience Centre aaiye, S G Highway, Ahmedabad. Ya WhatsApp par sample mangwaiye.",
+      "tts": "Jawaab hai Royal Feel. Experience Centre aaiye, S G Highway, Ahmedabad. Ya WhatsApp par sample mangwaiye."
+    }
+  ]
+}

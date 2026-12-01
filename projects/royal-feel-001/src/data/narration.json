@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "voice": "master",
+  "segments": [
+    {
+      "id": "SC01",
+      "text": "Kya aapka ghar sach mein royal dikhta hai?",
+      "tts": "Kya aapka ghar sach mein royal dikhta hai?"
+    },
+    {
+      "id": "SC02",
+      "text": "Naya ghar, naya furniture... par deewarein aur cabinets bilkul plain.",
+      "tts": "Naya ghar, naya furniture... par deewarein aur cabinets bilkul plain."
+    },
+    {
+      "id": "SC03",
+      "text": "Upar se kitchen ki garmi, paani aur scratches. Do saal mein sab kharab.",
+      "tts": "Upar se kitchen ki garmi, paani aur scratches. Do saal mein sab kharab."
+    },
+    {
+      "id": "SC04",
+      "text": "Isiliye aaya hai Royal Feel Laminate. The signature of premium interiors.",
+      "tts": "Isiliye aaya hai Royal Feel Laminate. The signature of premium interiors."
+    },
+    {
+      "id": "SC05",
+      "text": "Wooden, marble, stone, high gloss, super matte. Paanch sau se zyada designs.",
+      "tts": "Wooden, marble, stone, high gloss, super matte. Paanch sau se zyada designs."
+    },
+    {
+      "id": "SC06",
+      "text": "Sau percent waterproof. Ek sau assi degree tak heat proof. Aur das hazaar scratch tests pass.",
+      "tts": "Sau percent waterproof. Ek sau assi degree tak heat proof. Aur das hazaar scratch tests pass."
+    },
+    {
+      "id": "SC07",
+      "text": "Ek laminate, aur poora ghar lagega royal.",
+      "tts": "Ek laminate, aur poora ghar lagega royal."
+    },
+    {
+      "id": "SC08",
+      "text": "Aaj hi aaiye Royal Feel Experience Centre, S G Highway, Ahmedabad. Ya WhatsApp par sample mangwaiye.",
+      "tts": "Aaj hi aaiye Royal Feel Experience Centre, S G Highway, Ahmedabad. Ya WhatsApp par sample mangwaiye."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "voice": "master",
+  "segments": [
+    {
+      "id": "SC01",
+      "text": "Laminate ka business karte ho?",
+      "tts": "Laminate ka business karte ho?"
+    },
+    {
+      "id": "SC02",
+      "text": "Customer naye designs maangta hai... aur shelf par wahi purana stock.",
+      "tts": "Customer naye designs maangta hai... aur shelf par wahi purana stock."
+    },
+    {
+      "id": "SC03",
+      "text": "Royal Feel ke saath aapko milta hai laminate, plywood aur acrylic... sab ek hi brand se.",
+      "tts": "Royal Feel ke saath aapko milta hai laminate, plywood aur acrylic... sab ek hi brand se."
+    },
+    {
+      "id": "SC04",
+      "text": "Paanch hazaar se zyada designs, aur har design ka apna product code.",
+      "tts": "Paanch hazaar se zyada designs, aur har design ka apna product code."
+    },
+    {
+      "id": "SC05",
+      "text": "Order karna aasaan: design chuniye, sample add kariye, quantity daaliye, aur WhatsApp par bhej dijiye.",
+      "tts": "Order karna aasaan: design chuniye, sample add kariye, quantity daaliye, aur WhatsApp par bhej dijiye."
+    },
+    {
+      "id": "SC06",
+      "text": "Aur har sheet par QR scan kariye... points kamaiye, gifts claim kariye.",
+      "tts": "Aur har sheet par QR scan kariye... points kamaiye, gifts claim kariye."
+    },
+    {
+      "id": "SC07",
+      "text": "Paanch sau se zyada channel partners pehle se jude hain.",
+      "tts": "Paanch sau se zyada channel partners pehle se jude hain."
+    },
+    {
+      "id": "SC08",
+      "text": "Aap bhi baniye Royal Feel channel partner. Aaj hi WhatsApp kariye, ya Experience Centre aaiye, S G Highway, Ahmedabad.",
+      "tts": "Aap bhi baniye Royal Feel channel partner. Aaj hi WhatsApp kariye, ya Experience Centre aaiye, S G Highway, Ahmedabad."
+    }
+  ]
+}

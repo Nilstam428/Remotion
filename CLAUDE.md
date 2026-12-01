@@ -1,0 +1,31 @@
+# Video workspace (main folder) — rules for AI
+
+## Shared setup — never duplicate
+- **node_modules exists ONCE, in this main folder.** Projects under `projects/` resolve packages from here
+  (Node/Bun/TypeScript/Remotion walk up parent folders).
+  - NEVER run `bun install` / `npm install` inside `projects/*` or `templates/*`.
+  - Need a new package? Add it to the main `package.json` and run `bun install` here, once.
+  - Project `package.json` files carry scripts only, no dependencies.
+  - Render caches are shared too: every `remotion.config.ts` points at the ONE Chrome in
+    `node_modules/.remotion/` (main folder) and disables the per-project webpack cache. A `node_modules`
+    folder appearing inside a project after a render means that config block is missing; copy it from
+    `templates/base/remotion.config.ts`.
+- **Asset library = `asset/`** (brand, rooms, ui, sound-effects, videos, sprites-hd, ...).
+  - NEVER copy library files into a project by hand (no cp/Copy-Item, no re-downloading).
+  - Link exactly the files a scene needs:
+    `bun templates/use-assets.ts <project-id> <library-path>[=<dest-path>] ...`
+    Hard links: zero extra disk; default destination `assets/lib/<library-path>`.
+  - Only per-video files (voiceover, generated images) are created inside the project's `assets/`.
+- Don't list or read big trees (`node_modules`, `asset/sound-effects`, `asset/videos`) in full —
+  `ls` one level or search by name.
+
+## New video
+```
+bun templates/new-project.ts <preset> <project-id> "Title"     # presets: base, royal-reel, social-media, explainer, documentary, promotional
+bun templates/use-assets.ts <project-id> brand/logo-rayelfeel.png=images/brand/logo.png rooms/kitchen.png
+cd projects/<project-id>; bun run check; bun run dev
+```
+Preset workflow details: `templates/<preset>/README.md`.
+
+Every rendered video gets `out/post.md` beside `out/final_video.mp4`: title, description (Hinglish, same claims as the
+voiceover, contact details) and hashtags. It is part of "done", not an extra.

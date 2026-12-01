@@ -1,0 +1,95 @@
+# Dependencies
+node_modules/
+
+# Remotion renders and build outputs
+out/
+output/
+outputs/
+render/
+renders/
+rendered/
+dist/
+build/
+.remotion/
+.cache/
+tmp/
+temp/
+
+# Assets and media directories (including nested directories)
+asset/
+assets/
+public/
+sprites/
+media/
+audio/
+videos/
+images/
+footage/
+recordings/
+exports/
+fonts/
+
+# Video files
+*.mp4
+*.webm
+*.mov
+*.avi
+*.mkv
+*.m4v
+*.mpeg
+
+# Audio files
+*.mp3
+*.wav
+*.aac
+*.ogg
+*.flac
+*.m4a
+
+# Image files
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.avif
+*.psd
+*.tiff
+
+# Font files
+*.ttf
+*.otf
+*.woff
+*.woff2
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Compressed archives
+*.zip
+*.rar
+*.7z
+*.tar.gz

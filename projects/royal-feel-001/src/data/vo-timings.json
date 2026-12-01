@@ -1,0 +1,528 @@
+{
+  "fps": 30,
+  "voice": "master",
+  "engine": "energy",
+  "segments": [
+    {
+      "id": "SC01",
+      "durationSec": 2.2,
+      "durationInFrames": 66,
+      "words": [
+        {
+          "text": "Kya",
+          "start": 0.04,
+          "end": 0.235
+        },
+        {
+          "text": "aapka",
+          "start": 0.235,
+          "end": 0.625
+        },
+        {
+          "text": "ghar",
+          "start": 0.625,
+          "end": 0.82
+        },
+        {
+          "text": "sach",
+          "start": 0.82,
+          "end": 1.015
+        },
+        {
+          "text": "mein",
+          "start": 1.015,
+          "end": 1.21
+        },
+        {
+          "text": "royal",
+          "start": 1.21,
+          "end": 1.405
+        },
+        {
+          "text": "dikhta",
+          "start": 1.405,
+          "end": 1.795
+        },
+        {
+          "text": "hai?",
+          "start": 1.795,
+          "end": 1.99
+        }
+      ]
+    },
+    {
+      "id": "SC02",
+      "durationSec": 4.967,
+      "durationInFrames": 149,
+      "words": [
+        {
+          "text": "Naya",
+          "start": 0.22,
+          "end": 0.441
+        },
+        {
+          "text": "ghar,",
+          "start": 0.441,
+          "end": 0.661
+        },
+        {
+          "text": "naya",
+          "start": 0.661,
+          "end": 0.882
+        },
+        {
+          "text": "furniture...",
+          "start": 0.882,
+          "end": 1.904
+        },
+        {
+          "text": "par",
+          "start": 1.904,
+          "end": 2.544
+        },
+        {
+          "text": "deewarein",
+          "start": 2.545,
+          "end": 3.206
+        },
+        {
+          "text": "aur",
+          "start": 3.206,
+          "end": 3.427
+        },
+        {
+          "text": "cabinets",
+          "start": 3.427,
+          "end": 4.088
+        },
+        {
+          "text": "bilkul",
+          "start": 4.088,
+          "end": 4.529
+        },
+        {
+          "text": "plain.",
+          "start": 4.53,
+          "end": 4.75
+        }
+      ]
+    },
+    {
+      "id": "SC03",
+      "durationSec": 4.967,
+      "durationInFrames": 149,
+      "words": [
+        {
+          "text": "Upar",
+          "start": 0.203,
+          "end": 0.629
+        },
+        {
+          "text": "se",
+          "start": 0.629,
+          "end": 0.841
+        },
+        {
+          "text": "kitchen",
+          "start": 0.841,
+          "end": 1.266
+        },
+        {
+          "text": "ki",
+          "start": 1.267,
+          "end": 1.479
+        },
+        {
+          "text": "garmi,",
+          "start": 1.479,
+          "end": 2.074
+        },
+        {
+          "text": "paani",
+          "start": 2.074,
+          "end": 2.5
+        },
+        {
+          "text": "aur",
+          "start": 2.5,
+          "end": 2.712
+        },
+        {
+          "text": "scratches.",
+          "start": 2.712,
+          "end": 3.138
+        },
+        {
+          "text": "Do",
+          "start": 3.138,
+          "end": 3.64
+        },
+        {
+          "text": "saal",
+          "start": 3.64,
+          "end": 3.853
+        },
+        {
+          "text": "mein",
+          "start": 3.853,
+          "end": 4.065
+        },
+        {
+          "text": "sab",
+          "start": 4.066,
+          "end": 4.278
+        },
+        {
+          "text": "kharab.",
+          "start": 4.278,
+          "end": 4.703
+        }
+      ]
+    },
+    {
+      "id": "SC04",
+      "durationSec": 4.667,
+      "durationInFrames": 140,
+      "words": [
+        {
+          "text": "Isiliye",
+          "start": 0.277,
+          "end": 0.774
+        },
+        {
+          "text": "aaya",
+          "start": 0.774,
+          "end": 0.94
+        },
+        {
+          "text": "hai",
+          "start": 0.94,
+          "end": 1.106
+        },
+        {
+          "text": "Royal",
+          "start": 1.106,
+          "end": 1.272
+        },
+        {
+          "text": "Feel",
+          "start": 1.272,
+          "end": 1.438
+        },
+        {
+          "text": "Laminate.",
+          "start": 1.438,
+          "end": 2.532
+        },
+        {
+          "text": "The",
+          "start": 2.532,
+          "end": 2.698
+        },
+        {
+          "text": "signature",
+          "start": 2.698,
+          "end": 3.361
+        },
+        {
+          "text": "of",
+          "start": 3.361,
+          "end": 3.667
+        },
+        {
+          "text": "premium",
+          "start": 3.667,
+          "end": 3.999
+        },
+        {
+          "text": "interiors.",
+          "start": 3.999,
+          "end": 4.497
+        }
+      ]
+    },
+    {
+      "id": "SC05",
+      "durationSec": 5.3,
+      "durationInFrames": 159,
+      "words": [
+        {
+          "text": "Wooden,",
+          "start": 0.16,
+          "end": 0.636
+        },
+        {
+          "text": "marble,",
+          "start": 0.636,
+          "end": 1.232
+        },
+        {
+          "text": "stone,",
+          "start": 1.232,
+          "end": 1.707
+        },
+        {
+          "text": "high",
+          "start": 1.707,
+          "end": 2.095
+        },
+        {
+          "text": "gloss,",
+          "start": 2.095,
+          "end": 2.333
+        },
+        {
+          "text": "super",
+          "start": 2.333,
+          "end": 2.809
+        },
+        {
+          "text": "matte.",
+          "start": 2.809,
+          "end": 3.285
+        },
+        {
+          "text": "Paanch",
+          "start": 3.285,
+          "end": 3.783
+        },
+        {
+          "text": "sau",
+          "start": 3.783,
+          "end": 4.021
+        },
+        {
+          "text": "se",
+          "start": 4.021,
+          "end": 4.258
+        },
+        {
+          "text": "zyada",
+          "start": 4.259,
+          "end": 4.734
+        },
+        {
+          "text": "designs.",
+          "start": 4.734,
+          "end": 5.21
+        }
+      ]
+    },
+    {
+      "id": "SC06",
+      "durationSec": 5.933,
+      "durationInFrames": 178,
+      "words": [
+        {
+          "text": "Sau",
+          "start": 0.1,
+          "end": 0.337
+        },
+        {
+          "text": "percent",
+          "start": 0.337,
+          "end": 0.812
+        },
+        {
+          "text": "waterproof.",
+          "start": 0.812,
+          "end": 1.774
+        },
+        {
+          "text": "Ek",
+          "start": 1.774,
+          "end": 2.011
+        },
+        {
+          "text": "sau",
+          "start": 2.011,
+          "end": 2.248
+        },
+        {
+          "text": "assi",
+          "start": 2.248,
+          "end": 2.723
+        },
+        {
+          "text": "degree",
+          "start": 2.723,
+          "end": 3.197
+        },
+        {
+          "text": "tak",
+          "start": 3.197,
+          "end": 3.675
+        },
+        {
+          "text": "heat",
+          "start": 3.675,
+          "end": 3.912
+        },
+        {
+          "text": "proof.",
+          "start": 3.912,
+          "end": 4.149
+        },
+        {
+          "text": "Aur",
+          "start": 4.149,
+          "end": 4.386
+        },
+        {
+          "text": "das",
+          "start": 4.386,
+          "end": 4.624
+        },
+        {
+          "text": "hazaar",
+          "start": 4.624,
+          "end": 5.098
+        },
+        {
+          "text": "scratch",
+          "start": 5.098,
+          "end": 5.335
+        },
+        {
+          "text": "tests",
+          "start": 5.336,
+          "end": 5.573
+        },
+        {
+          "text": "pass.",
+          "start": 5.573,
+          "end": 5.81
+        }
+      ]
+    },
+    {
+      "id": "SC07",
+      "durationSec": 3.033,
+      "durationInFrames": 91,
+      "words": [
+        {
+          "text": "Ek",
+          "start": 0.137,
+          "end": 0.314
+        },
+        {
+          "text": "laminate,",
+          "start": 0.314,
+          "end": 1.431
+        },
+        {
+          "text": "aur",
+          "start": 1.431,
+          "end": 1.608
+        },
+        {
+          "text": "poora",
+          "start": 1.608,
+          "end": 1.962
+        },
+        {
+          "text": "ghar",
+          "start": 1.962,
+          "end": 2.139
+        },
+        {
+          "text": "lagega",
+          "start": 2.139,
+          "end": 2.67
+        },
+        {
+          "text": "royal.",
+          "start": 2.67,
+          "end": 2.847
+        }
+      ]
+    },
+    {
+      "id": "SC08",
+      "durationSec": 5.633,
+      "durationInFrames": 169,
+      "words": [
+        {
+          "text": "Aaj",
+          "start": 0.203,
+          "end": 0.378
+        },
+        {
+          "text": "hi",
+          "start": 0.378,
+          "end": 0.553
+        },
+        {
+          "text": "aaiye",
+          "start": 0.553,
+          "end": 0.728
+        },
+        {
+          "text": "Royal",
+          "start": 0.728,
+          "end": 0.903
+        },
+        {
+          "text": "Feel",
+          "start": 0.903,
+          "end": 1.077
+        },
+        {
+          "text": "Experience",
+          "start": 1.078,
+          "end": 1.777
+        },
+        {
+          "text": "Centre,",
+          "start": 1.777,
+          "end": 2.126
+        },
+        {
+          "text": "S",
+          "start": 2.126,
+          "end": 2.461
+        },
+        {
+          "text": "G",
+          "start": 2.461,
+          "end": 2.636
+        },
+        {
+          "text": "Highway,",
+          "start": 2.636,
+          "end": 2.986
+        },
+        {
+          "text": "Ahmedabad.",
+          "start": 2.986,
+          "end": 4.005
+        },
+        {
+          "text": "Ya",
+          "start": 4.005,
+          "end": 4.18
+        },
+        {
+          "text": "WhatsApp",
+          "start": 4.18,
+          "end": 4.529
+        },
+        {
+          "text": "par",
+          "start": 4.529,
+          "end": 4.704
+        },
+        {
+          "text": "sample",
+          "start": 4.704,
+          "end": 5.054
+        },
+        {
+          "text": "mangwaiye.",
+          "start": 5.054,
+          "end": 5.403
+        }
+      ]
+    }
+  ]
+}

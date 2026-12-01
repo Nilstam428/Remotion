@@ -1,0 +1,602 @@
+[
+  {
+    "scene_id": "SC01",
+    "purpose": "Intro — question to retailers",
+    "start_frame": 0,
+    "duration_in_frames": 67,
+    "visual_description": "Hero gradient, logo with shimmer, question below.",
+    "motion_description": "Logo scales in; question words land on spoken words.",
+    "on_screen_text": "Laminate ka *business* karte ho?",
+    "narration": "Laminate ka business karte ho?",
+    "assets": [
+      "images/brand/logo.png",
+      "audio/sfx/logo-reveal.wav",
+      "audio/vo/SC01.wav"
+    ],
+    "transition_in": "fade",
+    "transition_out": "gold_wipe",
+    "vo": {
+      "file": "audio/vo/SC01.wav",
+      "offset_frames": 14,
+      "duration_frames": 47
+    },
+    "sfx_cues": [
+      {
+        "file": "audio/sfx/logo-reveal.wav",
+        "offset": 0,
+        "volume": 0.3
+      }
+    ],
+    "captions": {
+      "mode": "off",
+      "hide_words": []
+    },
+    "accent": "#C9973A",
+    "bg_intensity": 1,
+    "lead_frames": 14,
+    "hold_frames": 6,
+    "reel": {
+      "layout": "intro",
+      "question": "Laminate ka *business* karte ho?",
+      "highlight_words": [
+        2
+      ]
+    }
+  },
+  {
+    "scene_id": "SC02",
+    "purpose": "Problem — customers want new designs, shelf has old stock",
+    "start_frame": 67,
+    "duration_in_frames": 130,
+    "visual_description": "Dull slabs pop in on a cream disc and get ✕ stamps; retailer thinking.",
+    "motion_description": "Slabs pop on 'wahi', 'purana', 'stock'.",
+    "on_screen_text": "Shelf par *purana* stock",
+    "narration": "Customer naye designs maangta hai... aur shelf par wahi purana stock.",
+    "assets": [
+      "images/brand/logo.png",
+      "images/finishes/5-beige.png",
+      "images/finishes/2-grey-stone.png",
+      "images/finishes/4-charcoal.png",
+      "images/presenter/woman-3-thinking.png",
+      "audio/sfx/whoosh.wav",
+      "audio/sfx/pop.wav",
+      "audio/vo/SC02.wav"
+    ],
+    "transition_in": "gold_wipe",
+    "transition_out": "gold_wipe",
+    "vo": {
+      "file": "audio/vo/SC02.wav",
+      "offset_frames": 0,
+      "duration_frames": 130
+    },
+    "sfx_cues": [
+      {
+        "file": "audio/sfx/whoosh.wav",
+        "offset": 0,
+        "volume": 0.28
+      },
+      {
+        "file": "audio/sfx/pop.wav",
+        "offset": 7,
+        "sync_word": 0,
+        "volume": 0.4
+      },
+      {
+        "file": "audio/sfx/pop.wav",
+        "offset": 24,
+        "sync_word": 1,
+        "volume": 0.4
+      },
+      {
+        "file": "audio/sfx/pop.wav",
+        "offset": 29,
+        "sync_word": 2,
+        "volume": 0.4
+      }
+    ],
+    "captions": {
+      "mode": "on",
+      "hide_words": []
+    },
+    "accent": "#B4432F",
+    "bg_intensity": 1,
+    "reel": {
+      "layout": "main",
+      "chapter": "HOOK",
+      "hook": "Shelf par *purana* stock",
+      "content": {
+        "type": "badges",
+        "tone": "warning",
+        "items": [
+          {
+            "src": "images/finishes/5-beige.png",
+            "at_word": 0
+          },
+          {
+            "src": "images/finishes/2-grey-stone.png",
+            "at_word": 1
+          },
+          {
+            "src": "images/finishes/4-charcoal.png",
+            "at_word": 2
+          }
+        ]
+      },
+      "presenter": {
+        "src": "images/presenter/woman-3-thinking.png",
+        "side": "center"
+      },
+      "highlight_words": [
+        1,
+        2,
+        9,
+        10
+      ]
+    }
+  },
+  {
+    "scene_id": "SC03",
+    "purpose": "One brand — laminate, plywood, acrylic",
+    "start_frame": 197,
+    "duration_in_frames": 164,
+    "visual_description": "Premium interior (website hero) with slow push-in; expert presenting.",
+    "motion_description": "Bass hit on 'Royal'; product names glow gold.",
+    "on_screen_text": "Ek brand, *teen* range",
+    "narration": "Royal Feel ke saath aapko milta hai laminate, plywood aur acrylic... sab ek hi brand se.",
+    "assets": [
+      "images/brand/logo.png",
+      "images/rooms/room-hero.jpg",
+      "images/presenter/man-1-presenting.png",
+      "audio/sfx/slow-whoosh.wav",
+      "audio/sfx/boom.wav",
+      "audio/vo/SC03.wav"
+    ],
+    "transition_in": "gold_wipe",
+    "transition_out": "gold_wipe",
+    "vo": {
+      "file": "audio/vo/SC03.wav",
+      "offset_frames": 0,
+      "duration_frames": 164
+    },
+    "sfx_cues": [
+      {
+        "file": "audio/sfx/slow-whoosh.wav",
+        "offset": 0,
+        "volume": 0.25
+      },
+      {
+        "file": "audio/sfx/boom.wav",
+        "offset": 7,
+        "sync_word": 0,
+        "volume": 0.32
+      }
+    ],
+    "captions": {
+      "mode": "on",
+      "hide_words": []
+    },
+    "accent": "#C9973A",
+    "bg_intensity": 1,
+    "reel": {
+      "layout": "main",
+      "chapter": "RANGE",
+      "hook": "Ek brand, *teen* range",
+      "content": {
+        "type": "image",
+        "src": "images/rooms/room-hero.jpg",
+        "zoom": 1.1,
+        "pan": "up"
+      },
+      "presenter": {
+        "src": "images/presenter/man-1-presenting.png",
+        "side": "center"
+      },
+      "highlight_words": [
+        7,
+        8,
+        10
+      ]
+    }
+  },
+  {
+    "scene_id": "SC04",
+    "purpose": "5000+ designs, each with a product code",
+    "start_frame": 361,
+    "duration_in_frames": 121,
+    "visual_description": "Finish cards cycle, ending on the app's collections screen with product codes.",
+    "motion_description": "Cards land on words; app screen lands on 'product code'.",
+    "on_screen_text": "*5000+* designs",
+    "narration": "Paanch hazaar se zyada designs, aur har design ka apna product code.",
+    "assets": [
+      "images/brand/logo.png",
+      "images/finishes/woodgrain.jpg",
+      "images/finishes/marble.jpg",
+      "images/finishes/high-gloss.jpg",
+      "images/app/phone-3-collections.png",
+      "images/presenter/man-6-pointing.png",
+      "audio/sfx/whoosh.wav",
+      "audio/sfx/ting.wav",
+      "audio/vo/SC04.wav"
+    ],
+    "transition_in": "gold_wipe",
+    "transition_out": "gold_wipe",
+    "vo": {
+      "file": "audio/vo/SC04.wav",
+      "offset_frames": 0,
+      "duration_frames": 121
+    },
+    "sfx_cues": [
+      {
+        "file": "audio/sfx/whoosh.wav",
+        "offset": 0,
+        "volume": 0.28
+      },
+      {
+        "file": "audio/sfx/ting.wav",
+        "offset": 93,
+        "sync_word": 10,
+        "volume": 0.28
+      }
+    ],
+    "captions": {
+      "mode": "on",
+      "hide_words": []
+    },
+    "accent": "#C9973A",
+    "bg_intensity": 1,
+    "reel": {
+      "layout": "main",
+      "chapter": "RANGE",
+      "hook": "*5000+* designs",
+      "content": {
+        "type": "carousel",
+        "items": [
+          {
+            "src": "images/finishes/woodgrain.jpg",
+            "label": "Wooden",
+            "at_word": 0
+          },
+          {
+            "src": "images/finishes/marble.jpg",
+            "label": "Marble",
+            "at_word": 2
+          },
+          {
+            "src": "images/finishes/high-gloss.jpg",
+            "label": "High Gloss",
+            "at_word": 4
+          },
+          {
+            "src": "images/app/phone-3-collections.png",
+            "label": "Product codes",
+            "at_word": 10,
+            "fit": "contain"
+          }
+        ]
+      },
+      "presenter": {
+        "src": "images/presenter/man-6-pointing.png",
+        "side": "center"
+      },
+      "highlight_words": [
+        0,
+        1,
+        10,
+        11
+      ]
+    }
+  },
+  {
+    "scene_id": "SC05",
+    "purpose": "Ordering in 4 steps, ending on WhatsApp",
+    "start_frame": 482,
+    "duration_in_frames": 175,
+    "visual_description": "App steps cycle on a cream disc; expert with phone.",
+    "motion_description": "Each step lands on its spoken word with a numbered label.",
+    "on_screen_text": "*4 step* mein order",
+    "narration": "Order karna aasaan: design chuniye, sample add kariye, quantity daaliye, aur WhatsApp par bhej dijiye.",
+    "assets": [
+      "images/brand/logo.png",
+      "images/app/phone-2-explore.png",
+      "images/app/add-sample.png",
+      "images/app/phone-7-sample.png",
+      "images/app/icon-whatsapp.png",
+      "images/presenter/man-4-phone.png",
+      "audio/sfx/whoosh.wav",
+      "audio/sfx/pop.wav",
+      "audio/vo/SC05.wav"
+    ],
+    "transition_in": "gold_wipe",
+    "transition_out": "gold_wipe",
+    "vo": {
+      "file": "audio/vo/SC05.wav",
+      "offset_frames": 0,
+      "duration_frames": 175
+    },
+    "sfx_cues": [
+      {
+        "file": "audio/sfx/whoosh.wav",
+        "offset": 0,
+        "volume": 0.28
+      },
+      {
+        "file": "audio/sfx/pop.wav",
+        "offset": 46,
+        "sync_word": 3,
+        "volume": 0.35
+      },
+      {
+        "file": "audio/sfx/pop.wav",
+        "offset": 67,
+        "sync_word": 5,
+        "volume": 0.35
+      },
+      {
+        "file": "audio/sfx/pop.wav",
+        "offset": 97,
+        "sync_word": 8,
+        "volume": 0.35
+      },
+      {
+        "file": "audio/sfx/pop.wav",
+        "offset": 139,
+        "sync_word": 11,
+        "volume": 0.35
+      }
+    ],
+    "captions": {
+      "mode": "on",
+      "hide_words": []
+    },
+    "accent": "#C9973A",
+    "bg_intensity": 1,
+    "reel": {
+      "layout": "main",
+      "chapter": "ORDER",
+      "hook": "*4 step* mein order",
+      "content": {
+        "type": "carousel",
+        "items": [
+          {
+            "src": "images/app/phone-2-explore.png",
+            "label": "1 · Choose design",
+            "at_word": 3,
+            "fit": "contain"
+          },
+          {
+            "src": "images/app/add-sample.png",
+            "label": "2 · Add sample",
+            "at_word": 5,
+            "fit": "contain"
+          },
+          {
+            "src": "images/app/phone-7-sample.png",
+            "label": "3 · Quantity",
+            "at_word": 8,
+            "fit": "contain"
+          },
+          {
+            "src": "images/app/icon-whatsapp.png",
+            "label": "4 · WhatsApp",
+            "at_word": 11,
+            "fit": "contain"
+          }
+        ]
+      },
+      "presenter": {
+        "src": "images/presenter/man-4-phone.png",
+        "side": "center"
+      },
+      "highlight_words": [
+        2,
+        11
+      ]
+    }
+  },
+  {
+    "scene_id": "SC06",
+    "purpose": "QR rewards on every sheet",
+    "start_frame": 657,
+    "duration_in_frames": 131,
+    "visual_description": "QR icon → rewards screen → gift on a cream disc; retailer with tablet.",
+    "motion_description": "Each lands on 'QR', 'points', 'gifts'.",
+    "on_screen_text": "Har sheet par *rewards*",
+    "narration": "Aur har sheet par QR scan kariye... points kamaiye, gifts claim kariye.",
+    "assets": [
+      "images/brand/logo.png",
+      "images/app/icon-qr-scan.png",
+      "images/app/phone-8-rewards.png",
+      "images/app/icon-gift.png",
+      "images/presenter/woman-2-tablet.png",
+      "audio/sfx/whoosh.wav",
+      "audio/sfx/ting.wav",
+      "audio/sfx/pop.wav",
+      "audio/vo/SC06.wav"
+    ],
+    "transition_in": "gold_wipe",
+    "transition_out": "gold_wipe",
+    "vo": {
+      "file": "audio/vo/SC06.wav",
+      "offset_frames": 0,
+      "duration_frames": 131
+    },
+    "sfx_cues": [
+      {
+        "file": "audio/sfx/whoosh.wav",
+        "offset": 0,
+        "volume": 0.28
+      },
+      {
+        "file": "audio/sfx/pop.wav",
+        "offset": 33,
+        "sync_word": 4,
+        "volume": 0.35
+      },
+      {
+        "file": "audio/sfx/ting.wav",
+        "offset": 61,
+        "sync_word": 7,
+        "volume": 0.3
+      },
+      {
+        "file": "audio/sfx/pop.wav",
+        "offset": 92,
+        "sync_word": 9,
+        "volume": 0.35
+      }
+    ],
+    "captions": {
+      "mode": "on",
+      "hide_words": []
+    },
+    "accent": "#C9973A",
+    "bg_intensity": 1,
+    "reel": {
+      "layout": "main",
+      "chapter": "REWARDS",
+      "hook": "Har sheet par *rewards*",
+      "content": {
+        "type": "carousel",
+        "items": [
+          {
+            "src": "images/app/icon-qr-scan.png",
+            "label": "Scan QR",
+            "at_word": 4,
+            "fit": "contain"
+          },
+          {
+            "src": "images/app/phone-8-rewards.png",
+            "label": "Earn points",
+            "at_word": 7,
+            "fit": "contain"
+          },
+          {
+            "src": "images/app/icon-gift.png",
+            "label": "Claim gifts",
+            "at_word": 9,
+            "fit": "contain"
+          }
+        ]
+      },
+      "presenter": {
+        "src": "images/presenter/woman-2-tablet.png",
+        "side": "center"
+      },
+      "highlight_words": [
+        4,
+        7,
+        9
+      ]
+    }
+  },
+  {
+    "scene_id": "SC07",
+    "purpose": "Social proof — 500+ channel partners",
+    "start_frame": 788,
+    "duration_in_frames": 95,
+    "visual_description": "Website stats bar on a cream disc; expert celebrating.",
+    "motion_description": "Ting on 'channel'.",
+    "on_screen_text": "*500+* partners",
+    "narration": "Paanch sau se zyada channel partners pehle se jude hain.",
+    "assets": [
+      "images/brand/logo.png",
+      "images/app/stats-partners.png",
+      "images/presenter/man-5-celebrate.png",
+      "audio/sfx/slow-whoosh.wav",
+      "audio/sfx/ting.wav",
+      "audio/vo/SC07.wav"
+    ],
+    "transition_in": "gold_wipe",
+    "transition_out": "gold_wipe",
+    "vo": {
+      "file": "audio/vo/SC07.wav",
+      "offset_frames": 0,
+      "duration_frames": 87
+    },
+    "sfx_cues": [
+      {
+        "file": "audio/sfx/slow-whoosh.wav",
+        "offset": 0,
+        "volume": 0.25
+      },
+      {
+        "file": "audio/sfx/ting.wav",
+        "offset": 31,
+        "sync_word": 4,
+        "volume": 0.32
+      }
+    ],
+    "captions": {
+      "mode": "on",
+      "hide_words": []
+    },
+    "accent": "#C9973A",
+    "bg_intensity": 1,
+    "hold_frames": 8,
+    "reel": {
+      "layout": "main",
+      "chapter": "PARTNER",
+      "hook": "*500+* partners",
+      "content": {
+        "type": "image",
+        "src": "images/app/stats-partners.png",
+        "fit": "contain"
+      },
+      "presenter": {
+        "src": "images/presenter/man-5-celebrate.png",
+        "side": "center"
+      },
+      "highlight_words": [
+        0,
+        1,
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "scene_id": "SC08",
+    "purpose": "CTA — become a channel partner",
+    "start_frame": 883,
+    "duration_in_frames": 275,
+    "visual_description": "Logo, heading, partner contact rows, pulsing CTA.",
+    "motion_description": "Rows slide in; CTA pops and pulses; hold at end.",
+    "on_screen_text": "Baniye *Channel Partner*",
+    "narration": "Aap bhi baniye Royal Feel channel partner. Aaj hi WhatsApp kariye, ya Experience Centre aaiye, S G Highway, Ahmedabad.",
+    "assets": [
+      "images/brand/logo.png",
+      "audio/sfx/logo-reveal.wav",
+      "audio/vo/SC08.wav"
+    ],
+    "transition_in": "gold_wipe",
+    "transition_out": "none",
+    "vo": {
+      "file": "audio/vo/SC08.wav",
+      "offset_frames": 0,
+      "duration_frames": 200
+    },
+    "sfx_cues": [
+      {
+        "file": "audio/sfx/logo-reveal.wav",
+        "offset": 0,
+        "volume": 0.22
+      }
+    ],
+    "captions": {
+      "mode": "on",
+      "hide_words": []
+    },
+    "accent": "#C9973A",
+    "bg_intensity": 1,
+    "tail_frames": 75,
+    "reel": {
+      "layout": "outro",
+      "outro_heading": "Baniye *Channel Partner*",
+      "highlight_words": [
+        5,
+        6,
+        9
+      ]
+    }
+  }
+]

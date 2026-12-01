@@ -1,0 +1,38 @@
+[
+  {
+    "scene_id": "SC01",
+    "purpose": "Example opening — replace in Phase 3 (documentary: slow, cinematic, no glitch cuts)",
+    "start_frame": 0,
+    "duration_in_frames": 144,
+    "visual_description": "Low-intensity grid, slow headline reveal.",
+    "motion_description": "SlamText at f10 and f25; calm background.",
+    "on_screen_text": "YOUR HOOK GOES HERE",
+    "narration": "",
+    "assets": ["fonts/Anton-Regular.woff2", "fonts/SpaceGrotesk-Bold.woff2", "fonts/JetBrainsMono-Medium.woff2"],
+    "transition_in": "none",
+    "transition_out": "none",
+    "vo": null,
+    "sfx_cues": [],
+    "captions": { "mode": "off", "hide_words": [] },
+    "accent": "#00F0FF",
+    "bg_intensity": 0.45
+  },
+  {
+    "scene_id": "SC02",
+    "purpose": "Example close — replace in Phase 3",
+    "start_frame": 144,
+    "duration_in_frames": 144,
+    "visual_description": "Quiet end card.",
+    "motion_description": "SlamText at f8 and f20; hold.",
+    "on_screen_text": "FOLLOW FOR MORE",
+    "narration": "",
+    "assets": ["fonts/Anton-Regular.woff2", "fonts/SpaceGrotesk-Bold.woff2"],
+    "transition_in": "none",
+    "transition_out": "none",
+    "vo": null,
+    "sfx_cues": [],
+    "captions": { "mode": "off", "hide_words": [] },
+    "accent": "#FFB020",
+    "bg_intensity": 0.4
+  }
+]

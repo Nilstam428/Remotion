@@ -1,0 +1,28 @@
+{
+  "name": "video-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Shared dependencies for every project in projects/ and templates/. Install ONCE here; projects resolve node_modules from this folder (Node/Bun walk up parent dirs). Never run bun install inside a project.",
+  "scripts": {
+    "new": "bun templates/new-project.ts",
+    "assets": "bun templates/use-assets.ts"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.545",
+    "@remotion/fonts": "^4.0.545",
+    "@remotion/media": "^4.0.545",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.545"
+  },
+  "devDependencies": {
+    "@fontsource/anton": "^5.3.0",
+    "@fontsource/jetbrains-mono": "^5.3.0",
+    "@fontsource/space-grotesk": "^5.3.0",
+    "@types/bun": "^1.4.5",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2"
+  }
+}

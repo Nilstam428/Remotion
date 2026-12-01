@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "voice": "master",
+  "segments": [
+    {
+      "id": "SC01",
+      "text": "Kya aapka kitchen ek bura din jhel sakta hai?",
+      "tts": "Kya aapka kitchen ek bura din jhel sakta hai?"
+    },
+    {
+      "id": "SC02",
+      "text": "Subah saat baje, chai seedha counter par gir gayi... ek kapda, aur daag gayab.",
+      "tts": "Subah saat baje, chai seedha counter par gir gayi... ek kapda, aur daag gayab."
+    },
+    {
+      "id": "SC03",
+      "text": "Dopahar ko garam pateela seedha shelf par rakh diya. Ek sau assi degree tak, koi nishaan nahi.",
+      "tts": "Dopahar ko garam pateela seedha shelf par rakh diya. Ek sau assi degree tak, koi nishaan nahi."
+    },
+    {
+      "id": "SC04",
+      "text": "Shaam ko bachchon ne chaabi se ragad diya. Das hazaar ragad ka test pass, scratch ka naam nahi.",
+      "tts": "Shaam ko bachchon ne chaabi se ragad diya. Das hazaar ragad ka test pass, scratch ka naam nahi."
+    },
+    {
+      "id": "SC05",
+      "text": "Raat ko poocha lagaya, paani hi paani... par sau percent waterproof, koi soojan nahi.",
+      "tts": "Raat ko poocha lagaya, paani hi paani... par sau percent waterproof, koi soojan nahi."
+    },
+    {
+      "id": "SC06",
+      "text": "Ek din, chaar musibat... aur Royal Feel Laminate bilkul naya jaisa.",
+      "tts": "Ek din, chaar musibat... aur Royal Feel Laminate bilkul naya jaisa."
+    },
+    {
+      "id": "SC07",
+      "text": "Royal Feel Experience Centre aaiye, S G Highway, Ahmedabad. Ya WhatsApp par sample mangwaiye.",
+      "tts": "Royal Feel Experience Centre aaiye, S G Highway, Ahmedabad. Ya WhatsApp par sample mangwaiye."
+    }
+  ]
+}

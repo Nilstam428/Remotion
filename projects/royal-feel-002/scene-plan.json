@@ -1,0 +1,505 @@
+[
+  {
+    "scene_id": "SC01",
+    "purpose": "Intro — the guests' question",
+    "start_frame": 0,
+    "duration_in_frames": 78,
+    "visual_description": "Hero gradient, logo with shimmer, question below.",
+    "motion_description": "Logo scales in; question words land on spoken words.",
+    "on_screen_text": "Yeh interior aakhir *kisne* kiya?",
+    "narration": "Yeh interior aakhir kisne kiya?",
+    "assets": [
+      "images/brand/logo.png",
+      "audio/sfx/logo-reveal.wav",
+      "audio/vo/SC01.wav"
+    ],
+    "transition_in": "fade",
+    "transition_out": "gold_wipe",
+    "vo": {
+      "file": "audio/vo/SC01.wav",
+      "offset_frames": 14,
+      "duration_frames": 58
+    },
+    "sfx_cues": [
+      {
+        "file": "audio/sfx/logo-reveal.wav",
+        "offset": 0,
+        "volume": 0.3
+      }
+    ],
+    "captions": {
+      "mode": "off",
+      "hide_words": []
+    },
+    "accent": "#C9973A",
+    "bg_intensity": 1,
+    "lead_frames": 14,
+    "hold_frames": 6,
+    "reel": {
+      "layout": "intro",
+      "question": "Yeh interior aakhir *kisne* kiya?",
+      "highlight_words": [
+        3
+      ]
+    }
+  },
+  {
+    "scene_id": "SC02",
+    "purpose": "Hook — Diwali, family amazed",
+    "start_frame": 78,
+    "duration_in_frames": 124,
+    "visual_description": "Warm lit living room in the round window; Priya with tablet.",
+    "motion_description": "Gold wipe in, ring draws, hook rises.",
+    "on_screen_text": "Sab *dekhte* reh gaye",
+    "narration": "Is Diwali, poori family ghar aayi... aur sab dekhte reh gaye.",
+    "assets": [
+      "images/brand/logo.png",
+      "video/festive-living.mp4",
+      "images/presenter/woman-2-tablet.png",
+      "audio/sfx/whoosh.wav",
+      "audio/vo/SC02.wav"
+    ],
+    "transition_in": "gold_wipe",
+    "transition_out": "gold_wipe",
+    "vo": {
+      "file": "audio/vo/SC02.wav",
+      "offset_frames": 0,
+      "duration_frames": 124
+    },
+    "sfx_cues": [
+      {
+        "file": "audio/sfx/whoosh.wav",
+        "offset": 0,
+        "volume": 0.28
+      }
+    ],
+    "captions": {
+      "mode": "on",
+      "hide_words": []
+    },
+    "accent": "#C9973A",
+    "bg_intensity": 1,
+    "reel": {
+      "layout": "main",
+      "chapter": "HOOK",
+      "hook": "Sab *dekhte* reh gaye",
+      "content": {
+        "type": "video",
+        "src": "video/festive-living.mp4",
+        "zoom": 1.15
+      },
+      "presenter": {
+        "src": "images/presenter/woman-2-tablet.png",
+        "side": "center"
+      },
+      "highlight_words": [
+        1,
+        8
+      ]
+    }
+  },
+  {
+    "scene_id": "SC03",
+    "purpose": "Flashback — the home was plain",
+    "start_frame": 202,
+    "duration_in_frames": 160,
+    "visual_description": "Bare white room; Priya thinking.",
+    "motion_description": "Ring draws in; caption highlights 'simple', 'Plain'.",
+    "on_screen_text": "Ek saal *pehle*",
+    "narration": "Ek saal pehle yahi ghar bilkul simple tha. Plain deewarein, purane cabinets.",
+    "assets": [
+      "images/brand/logo.png",
+      "video/plain-room.mp4",
+      "images/presenter/woman-3-thinking.png",
+      "audio/sfx/slow-whoosh.wav",
+      "audio/vo/SC03.wav"
+    ],
+    "transition_in": "gold_wipe",
+    "transition_out": "gold_wipe",
+    "vo": {
+      "file": "audio/vo/SC03.wav",
+      "offset_frames": 0,
+      "duration_frames": 160
+    },
+    "sfx_cues": [
+      {
+        "file": "audio/sfx/slow-whoosh.wav",
+        "offset": 0,
+        "volume": 0.25
+      }
+    ],
+    "captions": {
+      "mode": "on",
+      "hide_words": []
+    },
+    "accent": "#8C735A",
+    "bg_intensity": 1,
+    "reel": {
+      "layout": "main",
+      "chapter": "PROBLEM",
+      "hook": "Ek saal *pehle*",
+      "content": {
+        "type": "video",
+        "src": "video/plain-room.mp4",
+        "zoom": 1.2
+      },
+      "presenter": {
+        "src": "images/presenter/woman-3-thinking.png",
+        "side": "center"
+      },
+      "highlight_words": [
+        6,
+        8
+      ]
+    }
+  },
+  {
+    "scene_id": "SC04",
+    "purpose": "The choice — Royal Feel Laminate",
+    "start_frame": 362,
+    "duration_in_frames": 72,
+    "visual_description": "Wood-panelled shelves in the round window; expert presenting.",
+    "motion_description": "Bass hit on 'Royal'; brand words glow gold.",
+    "on_screen_text": "Phir aaya *Royal Feel*",
+    "narration": "Phir humne chuna Royal Feel Laminate.",
+    "assets": [
+      "images/brand/logo.png",
+      "video/golden-wall.mp4",
+      "images/presenter/man-1-presenting.png",
+      "audio/sfx/whoosh.wav",
+      "audio/sfx/boom.wav",
+      "audio/vo/SC04.wav"
+    ],
+    "transition_in": "gold_wipe",
+    "transition_out": "gold_wipe",
+    "vo": {
+      "file": "audio/vo/SC04.wav",
+      "offset_frames": 0,
+      "duration_frames": 64
+    },
+    "sfx_cues": [
+      {
+        "file": "audio/sfx/whoosh.wav",
+        "offset": 0,
+        "volume": 0.28
+      },
+      {
+        "file": "audio/sfx/boom.wav",
+        "offset": 29,
+        "sync_word": 3,
+        "volume": 0.35
+      }
+    ],
+    "captions": {
+      "mode": "on",
+      "hide_words": []
+    },
+    "accent": "#C9973A",
+    "bg_intensity": 1,
+    "hold_frames": 8,
+    "reel": {
+      "layout": "main",
+      "chapter": "SOLUTION",
+      "hook": "Phir aaya *Royal Feel*",
+      "content": {
+        "type": "video",
+        "src": "video/golden-wall.mp4",
+        "zoom": 1.12
+      },
+      "presenter": {
+        "src": "images/presenter/man-1-presenting.png",
+        "side": "center"
+      },
+      "highlight_words": [
+        3,
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "scene_id": "SC05",
+    "purpose": "Every room, a new finish",
+    "start_frame": 434,
+    "duration_in_frames": 120,
+    "visual_description": "Room cards cycle in the round window as each room is named; expert pointing.",
+    "motion_description": "Cards land on 'Living', 'kitchen', 'bedroom' with label pills.",
+    "on_screen_text": "Har kamra *naya*",
+    "narration": "Living room mein wooden, kitchen mein high gloss, bedroom mein marble.",
+    "assets": [
+      "images/brand/logo.png",
+      "images/rooms/living-wood.jpg",
+      "images/finishes/high-gloss.jpg",
+      "images/rooms/bedroom.png",
+      "images/presenter/man-6-pointing.png",
+      "audio/sfx/whoosh.wav",
+      "audio/sfx/pop.wav",
+      "audio/vo/SC05.wav"
+    ],
+    "transition_in": "gold_wipe",
+    "transition_out": "gold_wipe",
+    "vo": {
+      "file": "audio/vo/SC05.wav",
+      "offset_frames": 0,
+      "duration_frames": 120
+    },
+    "sfx_cues": [
+      {
+        "file": "audio/sfx/whoosh.wav",
+        "offset": 0,
+        "volume": 0.28
+      },
+      {
+        "file": "audio/sfx/pop.wav",
+        "offset": 49,
+        "sync_word": 4,
+        "volume": 0.35
+      },
+      {
+        "file": "audio/sfx/pop.wav",
+        "offset": 84,
+        "sync_word": 8,
+        "volume": 0.35
+      }
+    ],
+    "captions": {
+      "mode": "on",
+      "hide_words": []
+    },
+    "accent": "#C9973A",
+    "bg_intensity": 1,
+    "reel": {
+      "layout": "main",
+      "chapter": "SOLUTION",
+      "hook": "Har kamra *naya*",
+      "content": {
+        "type": "carousel",
+        "items": [
+          {
+            "src": "images/rooms/living-wood.jpg",
+            "label": "Living · Wooden",
+            "at_word": 0
+          },
+          {
+            "src": "images/finishes/high-gloss.jpg",
+            "label": "Kitchen · High Gloss",
+            "at_word": 4
+          },
+          {
+            "src": "images/rooms/bedroom.png",
+            "label": "Bedroom · Marble",
+            "at_word": 8
+          }
+        ]
+      },
+      "presenter": {
+        "src": "images/presenter/man-6-pointing.png",
+        "side": "center"
+      },
+      "highlight_words": [
+        3,
+        6,
+        7,
+        10
+      ]
+    }
+  },
+  {
+    "scene_id": "SC06",
+    "purpose": "Proof — still shining a year later",
+    "start_frame": 554,
+    "duration_in_frames": 144,
+    "visual_description": "Bright room behind waterproof and scratch badges; expert arms crossed.",
+    "motion_description": "Badges pop on 'paani' and 'scratch'.",
+    "on_screen_text": "Saal baad bhi *chamak*",
+    "narration": "Aur saal bhar baad bhi wahi chamak. Na paani ka nishaan, na koi scratch.",
+    "assets": [
+      "images/brand/logo.png",
+      "images/rooms/room-hero.jpg",
+      "images/badges/waterproof.png",
+      "images/badges/scratch.png",
+      "images/presenter/man-2-arms-crossed.png",
+      "audio/sfx/whoosh.wav",
+      "audio/sfx/pop.wav",
+      "audio/sfx/ting.wav",
+      "audio/vo/SC06.wav"
+    ],
+    "transition_in": "gold_wipe",
+    "transition_out": "gold_wipe",
+    "vo": {
+      "file": "audio/vo/SC06.wav",
+      "offset_frames": 0,
+      "duration_frames": 144
+    },
+    "sfx_cues": [
+      {
+        "file": "audio/sfx/whoosh.wav",
+        "offset": 0,
+        "volume": 0.28
+      },
+      {
+        "file": "audio/sfx/ting.wav",
+        "offset": 51,
+        "sync_word": 6,
+        "volume": 0.28
+      },
+      {
+        "file": "audio/sfx/pop.wav",
+        "offset": 84,
+        "sync_word": 8,
+        "volume": 0.4
+      },
+      {
+        "file": "audio/sfx/pop.wav",
+        "offset": 132,
+        "sync_word": 13,
+        "volume": 0.4
+      }
+    ],
+    "captions": {
+      "mode": "on",
+      "hide_words": []
+    },
+    "accent": "#C9973A",
+    "bg_intensity": 1,
+    "reel": {
+      "layout": "main",
+      "chapter": "PROOF",
+      "hook": "Saal baad bhi *chamak*",
+      "content": {
+        "type": "badges",
+        "tone": "positive",
+        "background": "images/rooms/room-hero.jpg",
+        "items": [
+          {
+            "src": "images/badges/waterproof.png",
+            "at_word": 8
+          },
+          {
+            "src": "images/badges/scratch.png",
+            "at_word": 13
+          }
+        ]
+      },
+      "presenter": {
+        "src": "images/presenter/man-2-arms-crossed.png",
+        "side": "center"
+      },
+      "highlight_words": [
+        6,
+        8,
+        13
+      ]
+    }
+  },
+  {
+    "scene_id": "SC07",
+    "purpose": "Payoff — every guest asks the same thing",
+    "start_frame": 698,
+    "duration_in_frames": 116,
+    "visual_description": "Cosy sofa corner in the round window; Priya happy.",
+    "motion_description": "Ting on 'sawaal'.",
+    "on_screen_text": "Sabka ek hi *sawaal*",
+    "narration": "Ab har mehmaan ka ek hi sawaal: yeh laminate kahaan se liya?",
+    "assets": [
+      "images/brand/logo.png",
+      "video/cozy-sofa.mp4",
+      "images/presenter/woman-4-happy.png",
+      "audio/sfx/slow-whoosh.wav",
+      "audio/sfx/ting.wav",
+      "audio/vo/SC07.wav"
+    ],
+    "transition_in": "gold_wipe",
+    "transition_out": "gold_wipe",
+    "vo": {
+      "file": "audio/vo/SC07.wav",
+      "offset_frames": 0,
+      "duration_frames": 108
+    },
+    "sfx_cues": [
+      {
+        "file": "audio/sfx/slow-whoosh.wav",
+        "offset": 0,
+        "volume": 0.25
+      },
+      {
+        "file": "audio/sfx/ting.wav",
+        "offset": 37,
+        "sync_word": 6,
+        "volume": 0.32
+      }
+    ],
+    "captions": {
+      "mode": "on",
+      "hide_words": []
+    },
+    "accent": "#C9973A",
+    "bg_intensity": 1,
+    "hold_frames": 8,
+    "reel": {
+      "layout": "main",
+      "chapter": "RESULT",
+      "hook": "Sabka ek hi *sawaal*",
+      "content": {
+        "type": "video",
+        "src": "video/cozy-sofa.mp4",
+        "zoom": 1.12
+      },
+      "presenter": {
+        "src": "images/presenter/woman-4-happy.png",
+        "side": "center"
+      },
+      "highlight_words": [
+        6,
+        8
+      ]
+    }
+  },
+  {
+    "scene_id": "SC08",
+    "purpose": "Outro — the answer: Royal Feel",
+    "start_frame": 814,
+    "duration_in_frames": 273,
+    "visual_description": "Logo, heading, contact rows, pulsing CTA.",
+    "motion_description": "Rows slide in; CTA pops and pulses; hold at end.",
+    "on_screen_text": "Jawaab: *Royal Feel*",
+    "narration": "Jawaab hai Royal Feel. Experience Centre aaiye, S G Highway, Ahmedabad. Ya WhatsApp par sample mangwaiye.",
+    "assets": [
+      "images/brand/logo.png",
+      "audio/sfx/logo-reveal.wav",
+      "audio/vo/SC08.wav"
+    ],
+    "transition_in": "gold_wipe",
+    "transition_out": "none",
+    "vo": {
+      "file": "audio/vo/SC08.wav",
+      "offset_frames": 0,
+      "duration_frames": 198
+    },
+    "sfx_cues": [
+      {
+        "file": "audio/sfx/logo-reveal.wav",
+        "offset": 0,
+        "volume": 0.22
+      }
+    ],
+    "captions": {
+      "mode": "on",
+      "hide_words": []
+    },
+    "accent": "#C9973A",
+    "bg_intensity": 1,
+    "tail_frames": 75,
+    "reel": {
+      "layout": "outro",
+      "outro_heading": "Jawaab: *Royal Feel*",
+      "highlight_words": [
+        2,
+        3,
+        4,
+        5,
+        12
+      ]
+    }
+  }
+]

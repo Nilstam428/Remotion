@@ -1,0 +1,474 @@
+[
+  {
+    "scene_id": "SC01",
+    "purpose": "Intro — can your kitchen survive a bad day?",
+    "start_frame": 0,
+    "duration_in_frames": 101,
+    "visual_description": "Hero gradient, logo with shimmer, question below.",
+    "motion_description": "Logo scales in; question words land on spoken words.",
+    "on_screen_text": "Kya aapka kitchen ek *bura din* jhel sakta hai?",
+    "narration": "Kya aapka kitchen ek bura din jhel sakta hai?",
+    "assets": [
+      "images/brand/logo.png",
+      "audio/sfx/logo-reveal.mp3",
+      "audio/vo/SC01.wav"
+    ],
+    "transition_in": "fade",
+    "transition_out": "gold_wipe",
+    "vo": {
+      "file": "audio/vo/SC01.wav",
+      "offset_frames": 14,
+      "duration_frames": 81
+    },
+    "sfx_cues": [
+      {
+        "file": "audio/sfx/logo-reveal.mp3",
+        "offset": 0,
+        "volume": 0.3
+      }
+    ],
+    "captions": {
+      "mode": "off",
+      "hide_words": []
+    },
+    "accent": "#C9973A",
+    "bg_intensity": 1,
+    "lead_frames": 14,
+    "hold_frames": 6,
+    "reel": {
+      "layout": "intro",
+      "question": "Kya aapka kitchen ek *bura din* jhel sakta hai?",
+      "highlight_words": [
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "scene_id": "SC02",
+    "purpose": "Morning — chai spill, wiped clean",
+    "start_frame": 101,
+    "duration_in_frames": 181,
+    "visual_description": "Stain & Easy Wipe Clean card on a cream disc; Priya thinking.",
+    "motion_description": "Card floats in; 'daag gayab' glows gold.",
+    "on_screen_text": "Chai ka *daag?*",
+    "narration": "Subah saat baje, chai seedha counter par gir gayi... ek kapda, aur daag gayab.",
+    "assets": [
+      "images/brand/logo.png",
+      "images/features/stain.png",
+      "images/presenter/woman-3-thinking.png",
+      "audio/sfx/whoosh.wav",
+      "audio/sfx/ting.mp3",
+      "audio/vo/SC02.wav"
+    ],
+    "transition_in": "gold_wipe",
+    "transition_out": "gold_wipe",
+    "vo": {
+      "file": "audio/vo/SC02.wav",
+      "offset_frames": 0,
+      "duration_frames": 181
+    },
+    "sfx_cues": [
+      {
+        "file": "audio/sfx/whoosh.wav",
+        "offset": 0,
+        "volume": 0.28
+      },
+      {
+        "file": "audio/sfx/ting.mp3",
+        "offset": 166,
+        "sync_word": 13,
+        "volume": 0.3
+      }
+    ],
+    "captions": {
+      "mode": "on",
+      "hide_words": []
+    },
+    "accent": "#C9973A",
+    "bg_intensity": 1,
+    "reel": {
+      "layout": "main",
+      "chapter": "SUBAH",
+      "hook": "Chai ka *daag?*",
+      "content": {
+        "type": "carousel",
+        "items": [
+          {
+            "src": "images/features/stain.png",
+            "label": "Stain proof",
+            "at_word": 0,
+            "fit": "contain"
+          }
+        ]
+      },
+      "presenter": {
+        "src": "images/presenter/woman-3-thinking.png",
+        "side": "center"
+      },
+      "highlight_words": [
+        3,
+        12,
+        13
+      ]
+    }
+  },
+  {
+    "scene_id": "SC03",
+    "purpose": "Afternoon — hot pot on the shelf, no mark",
+    "start_frame": 282,
+    "duration_in_frames": 168,
+    "visual_description": "180°C heat card, then Heat Proof badge; Priya with tablet.",
+    "motion_description": "Badge lands on 'assi'.",
+    "on_screen_text": "Garam *pateela*",
+    "narration": "Dopahar ko garam pateela seedha shelf par rakh diya. Ek sau assi degree tak, koi nishaan nahi.",
+    "assets": [
+      "images/brand/logo.png",
+      "images/features/heat.png",
+      "images/badges/heatproof.png",
+      "images/presenter/woman-2-tablet.png",
+      "audio/sfx/whoosh.wav",
+      "audio/sfx/pop.wav",
+      "audio/vo/SC03.wav"
+    ],
+    "transition_in": "gold_wipe",
+    "transition_out": "gold_wipe",
+    "vo": {
+      "file": "audio/vo/SC03.wav",
+      "offset_frames": 0,
+      "duration_frames": 168
+    },
+    "sfx_cues": [
+      {
+        "file": "audio/sfx/whoosh.wav",
+        "offset": 0,
+        "volume": 0.28
+      },
+      {
+        "file": "audio/sfx/pop.wav",
+        "offset": 102,
+        "sync_word": 11,
+        "volume": 0.4
+      }
+    ],
+    "captions": {
+      "mode": "on",
+      "hide_words": []
+    },
+    "accent": "#C9973A",
+    "bg_intensity": 1,
+    "reel": {
+      "layout": "main",
+      "chapter": "DOPAHAR",
+      "hook": "Garam *pateela*",
+      "content": {
+        "type": "carousel",
+        "items": [
+          {
+            "src": "images/features/heat.png",
+            "label": "180°C tested",
+            "at_word": 0,
+            "fit": "contain"
+          },
+          {
+            "src": "images/badges/heatproof.png",
+            "label": "Koi nishaan nahi",
+            "at_word": 11,
+            "fit": "contain"
+          }
+        ]
+      },
+      "presenter": {
+        "src": "images/presenter/woman-2-tablet.png",
+        "side": "center"
+      },
+      "highlight_words": [
+        2,
+        3,
+        11,
+        12,
+        16
+      ]
+    }
+  },
+  {
+    "scene_id": "SC04",
+    "purpose": "Evening — kids scrape with keys, no scratch",
+    "start_frame": 450,
+    "duration_in_frames": 178,
+    "visual_description": "10,000 cycles keys card, then Scratch Resistant badge; Priya thinking.",
+    "motion_description": "Badge lands on 'pass'.",
+    "on_screen_text": "Bachchon ki *chaabi*",
+    "narration": "Shaam ko bachchon ne chaabi se ragad diya. Das hazaar ragad ka test pass, scratch ka naam nahi.",
+    "assets": [
+      "images/brand/logo.png",
+      "images/features/scratch.png",
+      "images/badges/scratch.png",
+      "images/presenter/woman-3-thinking.png",
+      "audio/sfx/whoosh.wav",
+      "audio/sfx/pop.wav",
+      "audio/vo/SC04.wav"
+    ],
+    "transition_in": "gold_wipe",
+    "transition_out": "gold_wipe",
+    "vo": {
+      "file": "audio/vo/SC04.wav",
+      "offset_frames": 0,
+      "duration_frames": 178
+    },
+    "sfx_cues": [
+      {
+        "file": "audio/sfx/whoosh.wav",
+        "offset": 0,
+        "volume": 0.28
+      },
+      {
+        "file": "audio/sfx/pop.wav",
+        "offset": 129,
+        "sync_word": 13,
+        "volume": 0.4
+      }
+    ],
+    "captions": {
+      "mode": "on",
+      "hide_words": []
+    },
+    "accent": "#C9973A",
+    "bg_intensity": 1,
+    "reel": {
+      "layout": "main",
+      "chapter": "SHAAM",
+      "hook": "Bachchon ki *chaabi*",
+      "content": {
+        "type": "carousel",
+        "items": [
+          {
+            "src": "images/features/scratch.png",
+            "label": "10,000 cycles",
+            "at_word": 0,
+            "fit": "contain"
+          },
+          {
+            "src": "images/badges/scratch.png",
+            "label": "Test pass",
+            "at_word": 13,
+            "fit": "contain"
+          }
+        ]
+      },
+      "presenter": {
+        "src": "images/presenter/woman-3-thinking.png",
+        "side": "center"
+      },
+      "highlight_words": [
+        4,
+        13,
+        14
+      ]
+    }
+  },
+  {
+    "scene_id": "SC05",
+    "purpose": "Night — mopping water everywhere, no swelling",
+    "start_frame": 628,
+    "duration_in_frames": 165,
+    "visual_description": "100% Waterproof card, then Waterproof badge; Priya happy.",
+    "motion_description": "Badge lands on 'waterproof'.",
+    "on_screen_text": "Paani hi *paani*",
+    "narration": "Raat ko poocha lagaya, paani hi paani... par sau percent waterproof, koi soojan nahi.",
+    "assets": [
+      "images/brand/logo.png",
+      "images/features/waterproof.png",
+      "images/badges/waterproof.png",
+      "images/presenter/woman-4-happy.png",
+      "audio/sfx/whoosh.wav",
+      "audio/sfx/pop.wav",
+      "audio/vo/SC05.wav"
+    ],
+    "transition_in": "gold_wipe",
+    "transition_out": "gold_wipe",
+    "vo": {
+      "file": "audio/vo/SC05.wav",
+      "offset_frames": 0,
+      "duration_frames": 165
+    },
+    "sfx_cues": [
+      {
+        "file": "audio/sfx/whoosh.wav",
+        "offset": 0,
+        "volume": 0.28
+      },
+      {
+        "file": "audio/sfx/pop.wav",
+        "offset": 104,
+        "sync_word": 10,
+        "volume": 0.4
+      }
+    ],
+    "captions": {
+      "mode": "on",
+      "hide_words": []
+    },
+    "accent": "#C9973A",
+    "bg_intensity": 1,
+    "reel": {
+      "layout": "main",
+      "chapter": "RAAT",
+      "hook": "Paani hi *paani*",
+      "content": {
+        "type": "carousel",
+        "items": [
+          {
+            "src": "images/features/waterproof.png",
+            "label": "Zero absorption",
+            "at_word": 0,
+            "fit": "contain"
+          },
+          {
+            "src": "images/badges/waterproof.png",
+            "label": "Koi soojan nahi",
+            "at_word": 10,
+            "fit": "contain"
+          }
+        ]
+      },
+      "presenter": {
+        "src": "images/presenter/woman-4-happy.png",
+        "side": "center"
+      },
+      "highlight_words": [
+        4,
+        10,
+        12,
+        13
+      ]
+    }
+  },
+  {
+    "scene_id": "SC06",
+    "purpose": "Payoff — four disasters, still like new",
+    "start_frame": 793,
+    "duration_in_frames": 147,
+    "visual_description": "Premium room behind three test badges; expert presenting.",
+    "motion_description": "Badges pop on 'din', 'chaar', 'musibat'; bass hit on 'Royal'.",
+    "on_screen_text": "Chaar musibat, *ek* jawaab",
+    "narration": "Ek din, chaar musibat... aur Royal Feel Laminate bilkul naya jaisa.",
+    "assets": [
+      "images/brand/logo.png",
+      "images/rooms/room-hero.jpg",
+      "images/badges/heatproof.png",
+      "images/badges/scratch.png",
+      "images/badges/waterproof.png",
+      "images/presenter/man-1-presenting.png",
+      "audio/sfx/slow-whoosh.wav",
+      "audio/sfx/boom.wav",
+      "audio/vo/SC06.wav"
+    ],
+    "transition_in": "gold_wipe",
+    "transition_out": "gold_wipe",
+    "vo": {
+      "file": "audio/vo/SC06.wav",
+      "offset_frames": 0,
+      "duration_frames": 139
+    },
+    "sfx_cues": [
+      {
+        "file": "audio/sfx/slow-whoosh.wav",
+        "offset": 0,
+        "volume": 0.25
+      },
+      {
+        "file": "audio/sfx/boom.wav",
+        "offset": 64,
+        "sync_word": 5,
+        "volume": 0.32
+      }
+    ],
+    "captions": {
+      "mode": "on",
+      "hide_words": []
+    },
+    "accent": "#C9973A",
+    "bg_intensity": 1,
+    "hold_frames": 8,
+    "reel": {
+      "layout": "main",
+      "chapter": "ROYAL",
+      "hook": "Chaar musibat, *ek* jawaab",
+      "content": {
+        "type": "badges",
+        "tone": "positive",
+        "background": "images/rooms/room-hero.jpg",
+        "items": [
+          {
+            "src": "images/badges/heatproof.png",
+            "at_word": 1
+          },
+          {
+            "src": "images/badges/scratch.png",
+            "at_word": 2
+          },
+          {
+            "src": "images/badges/waterproof.png",
+            "at_word": 3
+          }
+        ]
+      },
+      "presenter": {
+        "src": "images/presenter/man-1-presenting.png",
+        "side": "center"
+      },
+      "highlight_words": [
+        5,
+        6,
+        7,
+        9
+      ]
+    }
+  },
+  {
+    "scene_id": "SC07",
+    "purpose": "CTA — visit / WhatsApp sample",
+    "start_frame": 940,
+    "duration_in_frames": 238,
+    "visual_description": "Logo, heading, contact rows, pulsing CTA.",
+    "motion_description": "Rows slide in; CTA pops and pulses; hold at end.",
+    "on_screen_text": "Har din *Royal*",
+    "narration": "Royal Feel Experience Centre aaiye, S G Highway, Ahmedabad. Ya WhatsApp par sample mangwaiye.",
+    "assets": [
+      "images/brand/logo.png",
+      "audio/sfx/logo-reveal.mp3",
+      "audio/vo/SC07.wav"
+    ],
+    "transition_in": "gold_wipe",
+    "transition_out": "none",
+    "vo": {
+      "file": "audio/vo/SC07.wav",
+      "offset_frames": 0,
+      "duration_frames": 163
+    },
+    "sfx_cues": [
+      {
+        "file": "audio/sfx/logo-reveal.mp3",
+        "offset": 0,
+        "volume": 0.22
+      }
+    ],
+    "captions": {
+      "mode": "on",
+      "hide_words": []
+    },
+    "accent": "#C9973A",
+    "bg_intensity": 1,
+    "tail_frames": 75,
+    "reel": {
+      "layout": "outro",
+      "outro_heading": "Har din *Royal*",
+      "highlight_words": [
+        0,
+        1,
+        10
+      ]
+    }
+  }
+]

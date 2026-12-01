@@ -1,0 +1,22 @@
+# base (neon-kit) files this preset does not use
+bun.lock
+src/scenes/SC01Intro.tsx
+src/scenes/SC02Outro.tsx
+src/components/NeonBackground.tsx
+src/components/CutFx.tsx
+src/components/FilmOverlay.tsx
+src/components/Captions.tsx
+src/components/Kinetic.tsx
+src/components/Phone.tsx
+src/components/Fx.tsx
+src/components/Icon.tsx
+scripts/synth-audio.ts
+scripts/tts.ps1
+scripts/process-vo.ts
+assets/fonts/Anton-Regular.woff2
+assets/fonts/JetBrainsMono-Medium.woff2
+assets/fonts/SpaceGrotesk-Bold.woff2
+assets/fonts/SpaceGrotesk-Medium.woff2
+assets/fonts/OFL-Anton.txt
+assets/fonts/OFL-JetBrainsMono.txt
+assets/fonts/OFL-SpaceGrotesk.txt

@@ -1,0 +1,569 @@
+[
+  {
+    "scene_id": "SC01",
+    "purpose": "Intro — the question",
+    "start_frame": 0,
+    "duration_in_frames": 80,
+    "visual_description": "Hero gradient, Royal Feel logo with shimmer, question below.",
+    "motion_description": "Logo scales in with reveal SFX; question words land on spoken words.",
+    "on_screen_text": "Kya aapka ghar sach mein *royal* dikhta hai?",
+    "narration": "Kya aapka ghar sach mein royal dikhta hai?",
+    "assets": [
+      "images/brand/logo.png",
+      "audio/sfx/logo-reveal.wav",
+      "audio/vo/SC01.wav"
+    ],
+    "transition_in": "fade",
+    "transition_out": "gold_wipe",
+    "vo": {
+      "file": "audio/vo/SC01.wav",
+      "offset_frames": 14,
+      "duration_frames": 66
+    },
+    "sfx_cues": [
+      {
+        "file": "audio/sfx/logo-reveal.wav",
+        "offset": 0,
+        "volume": 0.3
+      }
+    ],
+    "captions": {
+      "mode": "off",
+      "hide_words": []
+    },
+    "accent": "#C9973A",
+    "bg_intensity": 1,
+    "lead_frames": 14,
+    "tail_frames": 14,
+    "reel": {
+      "layout": "intro",
+      "question": "Kya aapka ghar sach mein *royal* dikhta hai?",
+      "highlight_words": [
+        5
+      ]
+    }
+  },
+  {
+    "scene_id": "SC02",
+    "purpose": "Hook — new home, plain look",
+    "start_frame": 80,
+    "duration_in_frames": 149,
+    "visual_description": "Bare white room in the round window; Priya holding a blueprint.",
+    "motion_description": "Gold wipe in, ring draws, hook rises, Priya rises in.",
+    "on_screen_text": "Ghar naya, look *purana?*",
+    "narration": "Naya ghar, naya furniture... par deewarein aur cabinets bilkul plain.",
+    "assets": [
+      "images/brand/logo.png",
+      "video/plain-room.mp4",
+      "images/presenter/woman-1-blueprint.png",
+      "audio/sfx/whoosh.wav",
+      "audio/vo/SC02.wav"
+    ],
+    "transition_in": "gold_wipe",
+    "transition_out": "gold_wipe",
+    "vo": {
+      "file": "audio/vo/SC02.wav",
+      "offset_frames": 0,
+      "duration_frames": 149
+    },
+    "sfx_cues": [
+      {
+        "file": "audio/sfx/whoosh.wav",
+        "offset": 0,
+        "volume": 0.28
+      }
+    ],
+    "captions": {
+      "mode": "on",
+      "hide_words": []
+    },
+    "accent": "#C9973A",
+    "bg_intensity": 1,
+    "reel": {
+      "layout": "main",
+      "chapter": "HOOK",
+      "hook": "Ghar naya, look *purana?*",
+      "content": {
+        "type": "video",
+        "src": "video/plain-room.mp4",
+        "zoom": 1.2
+      },
+      "presenter": {
+        "src": "images/presenter/woman-1-blueprint.png",
+        "side": "center"
+      },
+      "highlight_words": [
+        9
+      ]
+    }
+  },
+  {
+    "scene_id": "SC03",
+    "purpose": "Problem — heat, water, scratches ruin surfaces",
+    "start_frame": 229,
+    "duration_in_frames": 149,
+    "visual_description": "Dimmed kitchen; heat, water and scratch badges pop and get red ✕ stamps; Priya thinking.",
+    "motion_description": "Badges pop on 'garmi', 'paani', 'scratches'; ✕ stamps follow.",
+    "on_screen_text": "2 saal mein *kharab*",
+    "narration": "Upar se kitchen ki garmi, paani aur scratches. Do saal mein sab kharab.",
+    "assets": [
+      "images/brand/logo.png",
+      "images/rooms/kitchen-still.jpg",
+      "images/badges/heatproof.png",
+      "images/badges/waterproof.png",
+      "images/badges/scratch.png",
+      "images/presenter/woman-3-thinking.png",
+      "audio/sfx/whoosh.wav",
+      "audio/sfx/pop.wav",
+      "audio/vo/SC03.wav"
+    ],
+    "transition_in": "gold_wipe",
+    "transition_out": "gold_wipe",
+    "vo": {
+      "file": "audio/vo/SC03.wav",
+      "offset_frames": 0,
+      "duration_frames": 149
+    },
+    "sfx_cues": [
+      {
+        "file": "audio/sfx/whoosh.wav",
+        "offset": 0,
+        "volume": 0.28
+      },
+      {
+        "file": "audio/sfx/pop.wav",
+        "offset": 44,
+        "sync_word": 4,
+        "volume": 0.4
+      },
+      {
+        "file": "audio/sfx/pop.wav",
+        "offset": 62,
+        "sync_word": 5,
+        "volume": 0.4
+      },
+      {
+        "file": "audio/sfx/pop.wav",
+        "offset": 81,
+        "sync_word": 7,
+        "volume": 0.4
+      }
+    ],
+    "captions": {
+      "mode": "on",
+      "hide_words": []
+    },
+    "accent": "#B4432F",
+    "bg_intensity": 1,
+    "reel": {
+      "layout": "main",
+      "chapter": "PROBLEM",
+      "hook": "2 saal mein *kharab*",
+      "content": {
+        "type": "badges",
+        "tone": "warning",
+        "background": "images/rooms/kitchen-still.jpg",
+        "items": [
+          {
+            "src": "images/badges/heatproof.png",
+            "at_word": 4
+          },
+          {
+            "src": "images/badges/waterproof.png",
+            "at_word": 5
+          },
+          {
+            "src": "images/badges/scratch.png",
+            "at_word": 7
+          }
+        ]
+      },
+      "presenter": {
+        "src": "images/presenter/woman-3-thinking.png",
+        "side": "center"
+      },
+      "highlight_words": [
+        4,
+        5,
+        7,
+        12
+      ]
+    }
+  },
+  {
+    "scene_id": "SC04",
+    "purpose": "Solution — Royal Feel Laminate arrives",
+    "start_frame": 378,
+    "duration_in_frames": 140,
+    "visual_description": "Luxury living room in the round window; expert presenting.",
+    "motion_description": "Bass hit on 'Royal'; brand words glow gold in the caption.",
+    "on_screen_text": "Milo *Royal Feel* se",
+    "narration": "Isiliye aaya hai Royal Feel Laminate. The signature of premium interiors.",
+    "assets": [
+      "images/brand/logo.png",
+      "video/golden-wall.mp4",
+      "images/presenter/man-1-presenting.png",
+      "audio/sfx/slow-whoosh.wav",
+      "audio/sfx/boom.wav",
+      "audio/vo/SC04.wav"
+    ],
+    "transition_in": "gold_wipe",
+    "transition_out": "gold_wipe",
+    "vo": {
+      "file": "audio/vo/SC04.wav",
+      "offset_frames": 0,
+      "duration_frames": 140
+    },
+    "sfx_cues": [
+      {
+        "file": "audio/sfx/slow-whoosh.wav",
+        "offset": 0,
+        "volume": 0.25
+      },
+      {
+        "file": "audio/sfx/boom.wav",
+        "offset": 33,
+        "sync_word": 3,
+        "volume": 0.35
+      }
+    ],
+    "captions": {
+      "mode": "on",
+      "hide_words": []
+    },
+    "accent": "#C9973A",
+    "bg_intensity": 1,
+    "reel": {
+      "layout": "main",
+      "chapter": "SOLUTION",
+      "hook": "Milo *Royal Feel* se",
+      "content": {
+        "type": "video",
+        "src": "video/golden-wall.mp4",
+        "zoom": 1.15,
+        "playback_rate": 0.85
+      },
+      "presenter": {
+        "src": "images/presenter/man-1-presenting.png",
+        "side": "center"
+      },
+      "highlight_words": [
+        3,
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "scene_id": "SC05",
+    "purpose": "Range — 500+ finishes",
+    "start_frame": 518,
+    "duration_in_frames": 159,
+    "visual_description": "Finish swatches cycle in the round window as each is named; expert pointing.",
+    "motion_description": "Each finish lands on its spoken word with a label pill.",
+    "on_screen_text": "*500+* designs",
+    "narration": "Wooden, marble, stone, high gloss, super matte. Paanch sau se zyada designs.",
+    "assets": [
+      "images/brand/logo.png",
+      "images/finishes/woodgrain.jpg",
+      "images/finishes/marble.jpg",
+      "images/finishes/stone.jpg",
+      "images/finishes/high-gloss.jpg",
+      "images/finishes/super-matte.jpg",
+      "images/finishes/metallic.jpg",
+      "images/presenter/man-6-pointing.png",
+      "audio/sfx/whoosh.wav",
+      "audio/sfx/ting.wav",
+      "audio/vo/SC05.wav"
+    ],
+    "transition_in": "gold_wipe",
+    "transition_out": "gold_wipe",
+    "vo": {
+      "file": "audio/vo/SC05.wav",
+      "offset_frames": 0,
+      "duration_frames": 159
+    },
+    "sfx_cues": [
+      {
+        "file": "audio/sfx/whoosh.wav",
+        "offset": 0,
+        "volume": 0.28
+      },
+      {
+        "file": "audio/sfx/ting.wav",
+        "offset": 99,
+        "sync_word": 7,
+        "volume": 0.3
+      }
+    ],
+    "captions": {
+      "mode": "on",
+      "hide_words": []
+    },
+    "accent": "#C9973A",
+    "bg_intensity": 1,
+    "reel": {
+      "layout": "main",
+      "chapter": "SOLUTION",
+      "hook": "*500+* designs",
+      "content": {
+        "type": "carousel",
+        "items": [
+          {
+            "src": "images/finishes/woodgrain.jpg",
+            "label": "Wooden",
+            "at_word": 0
+          },
+          {
+            "src": "images/finishes/marble.jpg",
+            "label": "Marble",
+            "at_word": 1
+          },
+          {
+            "src": "images/finishes/stone.jpg",
+            "label": "Stone",
+            "at_word": 2
+          },
+          {
+            "src": "images/finishes/high-gloss.jpg",
+            "label": "High Gloss",
+            "at_word": 3
+          },
+          {
+            "src": "images/finishes/super-matte.jpg",
+            "label": "Super Matte",
+            "at_word": 5
+          },
+          {
+            "src": "images/finishes/metallic.jpg",
+            "label": "500+ Designs",
+            "at_word": 7
+          }
+        ]
+      },
+      "presenter": {
+        "src": "images/presenter/man-6-pointing.png",
+        "side": "center"
+      },
+      "highlight_words": [
+        7,
+        8,
+        11
+      ]
+    }
+  },
+  {
+    "scene_id": "SC06",
+    "purpose": "Proof — tested quality",
+    "start_frame": 677,
+    "duration_in_frames": 178,
+    "visual_description": "Bright room behind four quality badges popping in a 2×2 grid; expert arms crossed.",
+    "motion_description": "Badges pop on 'Sau', 'Ek', 'das', 'pass'.",
+    "on_screen_text": "Har test mein *pass*",
+    "narration": "Sau percent waterproof. Ek sau assi degree tak heat proof. Aur das hazaar scratch tests pass.",
+    "assets": [
+      "images/brand/logo.png",
+      "images/rooms/room-hero.jpg",
+      "images/badges/waterproof.png",
+      "images/badges/heatproof.png",
+      "images/badges/scratch.png",
+      "images/badges/antibacterial.png",
+      "images/presenter/man-2-arms-crossed.png",
+      "audio/sfx/whoosh.wav",
+      "audio/sfx/pop.wav",
+      "audio/sfx/ting.wav",
+      "audio/vo/SC06.wav"
+    ],
+    "transition_in": "gold_wipe",
+    "transition_out": "gold_wipe",
+    "vo": {
+      "file": "audio/vo/SC06.wav",
+      "offset_frames": 0,
+      "duration_frames": 178
+    },
+    "sfx_cues": [
+      {
+        "file": "audio/sfx/whoosh.wav",
+        "offset": 0,
+        "volume": 0.28
+      },
+      {
+        "file": "audio/sfx/pop.wav",
+        "offset": 3,
+        "sync_word": 0,
+        "volume": 0.4
+      },
+      {
+        "file": "audio/sfx/pop.wav",
+        "offset": 53,
+        "sync_word": 3,
+        "volume": 0.4
+      },
+      {
+        "file": "audio/sfx/pop.wav",
+        "offset": 132,
+        "sync_word": 11,
+        "volume": 0.4
+      },
+      {
+        "file": "audio/sfx/ting.wav",
+        "offset": 167,
+        "sync_word": 15,
+        "volume": 0.3
+      }
+    ],
+    "captions": {
+      "mode": "on",
+      "hide_words": []
+    },
+    "accent": "#C9973A",
+    "bg_intensity": 1,
+    "reel": {
+      "layout": "main",
+      "chapter": "PROOF",
+      "hook": "Har test mein *pass*",
+      "content": {
+        "type": "badges",
+        "tone": "positive",
+        "background": "images/rooms/room-hero.jpg",
+        "items": [
+          {
+            "src": "images/badges/waterproof.png",
+            "at_word": 0
+          },
+          {
+            "src": "images/badges/heatproof.png",
+            "at_word": 3
+          },
+          {
+            "src": "images/badges/scratch.png",
+            "at_word": 11
+          },
+          {
+            "src": "images/badges/antibacterial.png",
+            "at_word": 15
+          }
+        ]
+      },
+      "presenter": {
+        "src": "images/presenter/man-2-arms-crossed.png",
+        "side": "center"
+      },
+      "highlight_words": [
+        2,
+        9,
+        15
+      ]
+    }
+  },
+  {
+    "scene_id": "SC07",
+    "purpose": "Result — the home feels royal",
+    "start_frame": 855,
+    "duration_in_frames": 91,
+    "visual_description": "Warm wooden dining room in the round window; Priya happy.",
+    "motion_description": "Ting sparkle on 'royal'.",
+    "on_screen_text": "Ghar ab *royal*",
+    "narration": "Ek laminate, aur poora ghar lagega royal.",
+    "assets": [
+      "images/brand/logo.png",
+      "video/royal-dining.mp4",
+      "images/presenter/woman-4-happy.png",
+      "audio/sfx/slow-whoosh.wav",
+      "audio/sfx/ting.wav",
+      "audio/vo/SC07.wav"
+    ],
+    "transition_in": "gold_wipe",
+    "transition_out": "gold_wipe",
+    "vo": {
+      "file": "audio/vo/SC07.wav",
+      "offset_frames": 0,
+      "duration_frames": 91
+    },
+    "sfx_cues": [
+      {
+        "file": "audio/sfx/slow-whoosh.wav",
+        "offset": 0,
+        "volume": 0.25
+      },
+      {
+        "file": "audio/sfx/ting.wav",
+        "offset": 80,
+        "sync_word": 6,
+        "volume": 0.35
+      }
+    ],
+    "captions": {
+      "mode": "on",
+      "hide_words": []
+    },
+    "accent": "#C9973A",
+    "bg_intensity": 1,
+    "tail_frames": 18,
+    "reel": {
+      "layout": "main",
+      "chapter": "RESULT",
+      "hook": "Ghar ab *royal*",
+      "content": {
+        "type": "video",
+        "src": "video/royal-dining.mp4",
+        "zoom": 1.12
+      },
+      "presenter": {
+        "src": "images/presenter/woman-4-happy.png",
+        "side": "center"
+      },
+      "highlight_words": [
+        6
+      ]
+    }
+  },
+  {
+    "scene_id": "SC08",
+    "purpose": "Outro — visit the Experience Centre / WhatsApp sample",
+    "start_frame": 946,
+    "duration_in_frames": 244,
+    "visual_description": "Logo, heading, four contact rows, pulsing CTA.",
+    "motion_description": "Rows slide in alternately; CTA pops and pulses; hold at the end.",
+    "on_screen_text": "Visit our *Experience* Centre",
+    "narration": "Aaj hi aaiye Royal Feel Experience Centre, S G Highway, Ahmedabad. Ya WhatsApp par sample mangwaiye.",
+    "assets": [
+      "images/brand/logo.png",
+      "audio/sfx/logo-reveal.wav",
+      "audio/vo/SC08.wav"
+    ],
+    "transition_in": "gold_wipe",
+    "transition_out": "none",
+    "vo": {
+      "file": "audio/vo/SC08.wav",
+      "offset_frames": 0,
+      "duration_frames": 169
+    },
+    "sfx_cues": [
+      {
+        "file": "audio/sfx/logo-reveal.wav",
+        "offset": 0,
+        "volume": 0.22
+      }
+    ],
+    "captions": {
+      "mode": "on",
+      "hide_words": []
+    },
+    "accent": "#C9973A",
+    "bg_intensity": 1,
+    "lead_frames": 10,
+    "tail_frames": 75,
+    "reel": {
+      "layout": "outro",
+      "outro_heading": "Visit our *Experience* Centre",
+      "highlight_words": [
+        3,
+        4,
+        5,
+        6,
+        12
+      ]
+    }
+  }
+]

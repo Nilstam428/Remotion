@@ -1,0 +1,498 @@
+{
+  "fps": 30,
+  "voice": "master",
+  "engine": "energy",
+  "segments": [
+    {
+      "id": "SC01",
+      "durationSec": 1.933,
+      "durationInFrames": 58,
+      "words": [
+        {
+          "text": "Yeh",
+          "start": 0.03,
+          "end": 0.211
+        },
+        {
+          "text": "interior",
+          "start": 0.211,
+          "end": 0.754
+        },
+        {
+          "text": "aakhir",
+          "start": 0.755,
+          "end": 1.117
+        },
+        {
+          "text": "kisne",
+          "start": 1.117,
+          "end": 1.479
+        },
+        {
+          "text": "kiya?",
+          "start": 1.479,
+          "end": 1.66
+        }
+      ]
+    },
+    {
+      "id": "SC02",
+      "durationSec": 4.133,
+      "durationInFrames": 124,
+      "words": [
+        {
+          "text": "Is",
+          "start": 0.287,
+          "end": 0.453
+        },
+        {
+          "text": "Diwali,",
+          "start": 0.453,
+          "end": 0.95
+        },
+        {
+          "text": "poori",
+          "start": 0.95,
+          "end": 1.482
+        },
+        {
+          "text": "family",
+          "start": 1.482,
+          "end": 1.98
+        },
+        {
+          "text": "ghar",
+          "start": 1.98,
+          "end": 2.145
+        },
+        {
+          "text": "aayi...",
+          "start": 2.146,
+          "end": 2.871
+        },
+        {
+          "text": "aur",
+          "start": 2.871,
+          "end": 3.037
+        },
+        {
+          "text": "sab",
+          "start": 3.037,
+          "end": 3.203
+        },
+        {
+          "text": "dekhte",
+          "start": 3.203,
+          "end": 3.535
+        },
+        {
+          "text": "reh",
+          "start": 3.535,
+          "end": 3.701
+        },
+        {
+          "text": "gaye.",
+          "start": 3.701,
+          "end": 3.867
+        }
+      ]
+    },
+    {
+      "id": "SC03",
+      "durationSec": 5.333,
+      "durationInFrames": 160,
+      "words": [
+        {
+          "text": "Ek",
+          "start": 0.283,
+          "end": 0.482
+        },
+        {
+          "text": "saal",
+          "start": 0.482,
+          "end": 0.681
+        },
+        {
+          "text": "pehle",
+          "start": 0.681,
+          "end": 1.078
+        },
+        {
+          "text": "yahi",
+          "start": 1.078,
+          "end": 1.475
+        },
+        {
+          "text": "ghar",
+          "start": 1.475,
+          "end": 1.674
+        },
+        {
+          "text": "bilkul",
+          "start": 1.674,
+          "end": 2.071
+        },
+        {
+          "text": "simple",
+          "start": 2.071,
+          "end": 2.468
+        },
+        {
+          "text": "tha.",
+          "start": 2.468,
+          "end": 3.127
+        },
+        {
+          "text": "Plain",
+          "start": 3.127,
+          "end": 3.326
+        },
+        {
+          "text": "deewarein,",
+          "start": 3.326,
+          "end": 3.922
+        },
+        {
+          "text": "purane",
+          "start": 3.922,
+          "end": 4.517
+        },
+        {
+          "text": "cabinets.",
+          "start": 4.518,
+          "end": 5.113
+        }
+      ]
+    },
+    {
+      "id": "SC04",
+      "durationSec": 2.133,
+      "durationInFrames": 64,
+      "words": [
+        {
+          "text": "Phir",
+          "start": 0.19,
+          "end": 0.345
+        },
+        {
+          "text": "humne",
+          "start": 0.345,
+          "end": 0.654
+        },
+        {
+          "text": "chuna",
+          "start": 0.654,
+          "end": 0.963
+        },
+        {
+          "text": "Royal",
+          "start": 0.963,
+          "end": 1.117
+        },
+        {
+          "text": "Feel",
+          "start": 1.117,
+          "end": 1.272
+        },
+        {
+          "text": "Laminate.",
+          "start": 1.272,
+          "end": 1.89
+        }
+      ]
+    },
+    {
+      "id": "SC05",
+      "durationSec": 4,
+      "durationInFrames": 120,
+      "words": [
+        {
+          "text": "Living",
+          "start": 0.247,
+          "end": 0.639
+        },
+        {
+          "text": "room",
+          "start": 0.639,
+          "end": 0.835
+        },
+        {
+          "text": "mein",
+          "start": 0.836,
+          "end": 1.032
+        },
+        {
+          "text": "wooden,",
+          "start": 1.032,
+          "end": 1.624
+        },
+        {
+          "text": "kitchen",
+          "start": 1.624,
+          "end": 2.017
+        },
+        {
+          "text": "mein",
+          "start": 2.017,
+          "end": 2.213
+        },
+        {
+          "text": "high",
+          "start": 2.213,
+          "end": 2.409
+        },
+        {
+          "text": "gloss,",
+          "start": 2.409,
+          "end": 2.785
+        },
+        {
+          "text": "bedroom",
+          "start": 2.786,
+          "end": 3.178
+        },
+        {
+          "text": "mein",
+          "start": 3.178,
+          "end": 3.374
+        },
+        {
+          "text": "marble.",
+          "start": 3.374,
+          "end": 3.767
+        }
+      ]
+    },
+    {
+      "id": "SC06",
+      "durationSec": 4.8,
+      "durationInFrames": 144,
+      "words": [
+        {
+          "text": "Aur",
+          "start": 0.237,
+          "end": 0.444
+        },
+        {
+          "text": "saal",
+          "start": 0.445,
+          "end": 0.652
+        },
+        {
+          "text": "bhar",
+          "start": 0.652,
+          "end": 0.86
+        },
+        {
+          "text": "baad",
+          "start": 0.86,
+          "end": 1.068
+        },
+        {
+          "text": "bhi",
+          "start": 1.068,
+          "end": 1.276
+        },
+        {
+          "text": "wahi",
+          "start": 1.276,
+          "end": 1.691
+        },
+        {
+          "text": "chamak.",
+          "start": 1.691,
+          "end": 2.107
+        },
+        {
+          "text": "Na",
+          "start": 2.107,
+          "end": 2.794
+        },
+        {
+          "text": "paani",
+          "start": 2.795,
+          "end": 3.21
+        },
+        {
+          "text": "ka",
+          "start": 3.21,
+          "end": 3.418
+        },
+        {
+          "text": "nishaan,",
+          "start": 3.418,
+          "end": 3.983
+        },
+        {
+          "text": "na",
+          "start": 3.983,
+          "end": 4.191
+        },
+        {
+          "text": "koi",
+          "start": 4.191,
+          "end": 4.399
+        },
+        {
+          "text": "scratch.",
+          "start": 4.399,
+          "end": 4.607
+        }
+      ]
+    },
+    {
+      "id": "SC07",
+      "durationSec": 3.6,
+      "durationInFrames": 108,
+      "words": [
+        {
+          "text": "Ab",
+          "start": 0.197,
+          "end": 0.347
+        },
+        {
+          "text": "har",
+          "start": 0.347,
+          "end": 0.497
+        },
+        {
+          "text": "mehmaan",
+          "start": 0.497,
+          "end": 0.797
+        },
+        {
+          "text": "ka",
+          "start": 0.797,
+          "end": 0.947
+        },
+        {
+          "text": "ek",
+          "start": 0.947,
+          "end": 1.097
+        },
+        {
+          "text": "hi",
+          "start": 1.097,
+          "end": 1.247
+        },
+        {
+          "text": "sawaal:",
+          "start": 1.247,
+          "end": 1.547
+        },
+        {
+          "text": "yeh",
+          "start": 1.547,
+          "end": 1.697
+        },
+        {
+          "text": "laminate",
+          "start": 1.697,
+          "end": 2.787
+        },
+        {
+          "text": "kahaan",
+          "start": 2.787,
+          "end": 3.087
+        },
+        {
+          "text": "se",
+          "start": 3.087,
+          "end": 3.237
+        },
+        {
+          "text": "liya?",
+          "start": 3.237,
+          "end": 3.387
+        }
+      ]
+    },
+    {
+      "id": "SC08",
+      "durationSec": 6.6,
+      "durationInFrames": 198,
+      "words": [
+        {
+          "text": "Jawaab",
+          "start": 0.227,
+          "end": 0.579
+        },
+        {
+          "text": "hai",
+          "start": 0.579,
+          "end": 0.755
+        },
+        {
+          "text": "Royal",
+          "start": 0.755,
+          "end": 1.101
+        },
+        {
+          "text": "Feel.",
+          "start": 1.101,
+          "end": 1.277
+        },
+        {
+          "text": "Experience",
+          "start": 1.277,
+          "end": 2.421
+        },
+        {
+          "text": "Centre",
+          "start": 2.421,
+          "end": 2.773
+        },
+        {
+          "text": "aaiye,",
+          "start": 2.774,
+          "end": 2.95
+        },
+        {
+          "text": "S",
+          "start": 2.95,
+          "end": 3.126
+        },
+        {
+          "text": "G",
+          "start": 3.126,
+          "end": 3.502
+        },
+        {
+          "text": "Highway,",
+          "start": 3.502,
+          "end": 3.854
+        },
+        {
+          "text": "Ahmedabad.",
+          "start": 3.854,
+          "end": 4.558
+        },
+        {
+          "text": "Ya",
+          "start": 4.558,
+          "end": 5.134
+        },
+        {
+          "text": "WhatsApp",
+          "start": 5.134,
+          "end": 5.486
+        },
+        {
+          "text": "par",
+          "start": 5.486,
+          "end": 5.662
+        },
+        {
+          "text": "sample",
+          "start": 5.662,
+          "end": 6.015
+        },
+        {
+          "text": "mangwaiye.",
+          "start": 6.015,
+          "end": 6.367
+        }
+      ]
+    }
+  ]
+}

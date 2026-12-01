@@ -1,0 +1,541 @@
+{
+  "fps": 30,
+  "voice": "master",
+  "engine": "energy",
+  "segments": [
+    {
+      "id": "SC01",
+      "durationSec": 2.7,
+      "durationInFrames": 81,
+      "words": [
+        {
+          "text": "Kya",
+          "start": 0.03,
+          "end": 0.213
+        },
+        {
+          "text": "aapka",
+          "start": 0.213,
+          "end": 0.579
+        },
+        {
+          "text": "kitchen",
+          "start": 0.579,
+          "end": 0.945
+        },
+        {
+          "text": "ek",
+          "start": 0.945,
+          "end": 1.128
+        },
+        {
+          "text": "bura",
+          "start": 1.129,
+          "end": 1.495
+        },
+        {
+          "text": "din",
+          "start": 1.495,
+          "end": 1.678
+        },
+        {
+          "text": "jhel",
+          "start": 1.678,
+          "end": 1.861
+        },
+        {
+          "text": "sakta",
+          "start": 1.861,
+          "end": 2.227
+        },
+        {
+          "text": "hai?",
+          "start": 2.227,
+          "end": 2.41
+        }
+      ]
+    },
+    {
+      "id": "SC02",
+      "durationSec": 6.033,
+      "durationInFrames": 181,
+      "words": [
+        {
+          "text": "Subah",
+          "start": 0.31,
+          "end": 0.733
+        },
+        {
+          "text": "saat",
+          "start": 0.733,
+          "end": 0.945
+        },
+        {
+          "text": "baje,",
+          "start": 0.945,
+          "end": 1.858
+        },
+        {
+          "text": "chai",
+          "start": 1.858,
+          "end": 2.069
+        },
+        {
+          "text": "seedha",
+          "start": 2.07,
+          "end": 2.493
+        },
+        {
+          "text": "counter",
+          "start": 2.493,
+          "end": 2.916
+        },
+        {
+          "text": "par",
+          "start": 2.916,
+          "end": 3.127
+        },
+        {
+          "text": "gir",
+          "start": 3.127,
+          "end": 3.879
+        },
+        {
+          "text": "gayi...",
+          "start": 3.879,
+          "end": 4.091
+        },
+        {
+          "text": "ek",
+          "start": 4.091,
+          "end": 4.302
+        },
+        {
+          "text": "kapda,",
+          "start": 4.302,
+          "end": 5.095
+        },
+        {
+          "text": "aur",
+          "start": 5.095,
+          "end": 5.307
+        },
+        {
+          "text": "daag",
+          "start": 5.307,
+          "end": 5.518
+        },
+        {
+          "text": "gayab.",
+          "start": 5.519,
+          "end": 5.73
+        }
+      ]
+    },
+    {
+      "id": "SC03",
+      "durationSec": 5.6,
+      "durationInFrames": 168,
+      "words": [
+        {
+          "text": "Dopahar",
+          "start": 0.287,
+          "end": 0.77
+        },
+        {
+          "text": "ko",
+          "start": 0.77,
+          "end": 0.931
+        },
+        {
+          "text": "garam",
+          "start": 0.931,
+          "end": 1.253
+        },
+        {
+          "text": "pateela",
+          "start": 1.253,
+          "end": 1.737
+        },
+        {
+          "text": "seedha",
+          "start": 1.737,
+          "end": 2.059
+        },
+        {
+          "text": "shelf",
+          "start": 2.059,
+          "end": 2.22
+        },
+        {
+          "text": "par",
+          "start": 2.22,
+          "end": 2.381
+        },
+        {
+          "text": "rakh",
+          "start": 2.381,
+          "end": 2.542
+        },
+        {
+          "text": "diya.",
+          "start": 2.542,
+          "end": 3.093
+        },
+        {
+          "text": "Ek",
+          "start": 3.093,
+          "end": 3.254
+        },
+        {
+          "text": "sau",
+          "start": 3.255,
+          "end": 3.416
+        },
+        {
+          "text": "assi",
+          "start": 3.416,
+          "end": 3.738
+        },
+        {
+          "text": "degree",
+          "start": 3.738,
+          "end": 4.06
+        },
+        {
+          "text": "tak,",
+          "start": 4.06,
+          "end": 4.221
+        },
+        {
+          "text": "koi",
+          "start": 4.221,
+          "end": 4.732
+        },
+        {
+          "text": "nishaan",
+          "start": 4.732,
+          "end": 5.054
+        },
+        {
+          "text": "nahi.",
+          "start": 5.055,
+          "end": 5.377
+        }
+      ]
+    },
+    {
+      "id": "SC04",
+      "durationSec": 5.933,
+      "durationInFrames": 178,
+      "words": [
+        {
+          "text": "Shaam",
+          "start": 0.227,
+          "end": 0.43
+        },
+        {
+          "text": "ko",
+          "start": 0.43,
+          "end": 0.633
+        },
+        {
+          "text": "bachchon",
+          "start": 0.633,
+          "end": 1.04
+        },
+        {
+          "text": "ne",
+          "start": 1.04,
+          "end": 1.243
+        },
+        {
+          "text": "chaabi",
+          "start": 1.243,
+          "end": 1.65
+        },
+        {
+          "text": "se",
+          "start": 1.65,
+          "end": 1.853
+        },
+        {
+          "text": "ragad",
+          "start": 1.853,
+          "end": 2.66
+        },
+        {
+          "text": "diya.",
+          "start": 2.66,
+          "end": 2.863
+        },
+        {
+          "text": "Das",
+          "start": 2.863,
+          "end": 3.067
+        },
+        {
+          "text": "hazaar",
+          "start": 3.067,
+          "end": 3.473
+        },
+        {
+          "text": "ragad",
+          "start": 3.473,
+          "end": 3.88
+        },
+        {
+          "text": "ka",
+          "start": 3.88,
+          "end": 4.083
+        },
+        {
+          "text": "test",
+          "start": 4.083,
+          "end": 4.287
+        },
+        {
+          "text": "pass,",
+          "start": 4.287,
+          "end": 4.72
+        },
+        {
+          "text": "scratch",
+          "start": 4.72,
+          "end": 4.923
+        },
+        {
+          "text": "ka",
+          "start": 4.923,
+          "end": 5.127
+        },
+        {
+          "text": "naam",
+          "start": 5.127,
+          "end": 5.33
+        },
+        {
+          "text": "nahi.",
+          "start": 5.33,
+          "end": 5.737
+        }
+      ]
+    },
+    {
+      "id": "SC05",
+      "durationSec": 5.5,
+      "durationInFrames": 165,
+      "words": [
+        {
+          "text": "Raat",
+          "start": 0.183,
+          "end": 0.366
+        },
+        {
+          "text": "ko",
+          "start": 0.366,
+          "end": 0.549
+        },
+        {
+          "text": "poocha",
+          "start": 0.55,
+          "end": 0.916
+        },
+        {
+          "text": "lagaya,",
+          "start": 0.916,
+          "end": 1.282
+        },
+        {
+          "text": "paani",
+          "start": 1.282,
+          "end": 1.868
+        },
+        {
+          "text": "hi",
+          "start": 1.868,
+          "end": 2.051
+        },
+        {
+          "text": "paani...",
+          "start": 2.051,
+          "end": 2.417
+        },
+        {
+          "text": "par",
+          "start": 2.417,
+          "end": 2.92
+        },
+        {
+          "text": "sau",
+          "start": 2.92,
+          "end": 3.103
+        },
+        {
+          "text": "percent",
+          "start": 3.103,
+          "end": 3.469
+        },
+        {
+          "text": "waterproof,",
+          "start": 3.469,
+          "end": 4.018
+        },
+        {
+          "text": "koi",
+          "start": 4.018,
+          "end": 4.551
+        },
+        {
+          "text": "soojan",
+          "start": 4.551,
+          "end": 4.917
+        },
+        {
+          "text": "nahi.",
+          "start": 4.917,
+          "end": 5.283
+        }
+      ]
+    },
+    {
+      "id": "SC06",
+      "durationSec": 4.633,
+      "durationInFrames": 139,
+      "words": [
+        {
+          "text": "Ek",
+          "start": 0.193,
+          "end": 0.401
+        },
+        {
+          "text": "din,",
+          "start": 0.401,
+          "end": 0.609
+        },
+        {
+          "text": "chaar",
+          "start": 0.609,
+          "end": 0.977
+        },
+        {
+          "text": "musibat...",
+          "start": 0.977,
+          "end": 1.6
+        },
+        {
+          "text": "aur",
+          "start": 1.6,
+          "end": 2.138
+        },
+        {
+          "text": "Royal",
+          "start": 2.138,
+          "end": 2.346
+        },
+        {
+          "text": "Feel",
+          "start": 2.346,
+          "end": 2.553
+        },
+        {
+          "text": "Laminate",
+          "start": 2.553,
+          "end": 3.384
+        },
+        {
+          "text": "bilkul",
+          "start": 3.385,
+          "end": 3.8
+        },
+        {
+          "text": "naya",
+          "start": 3.8,
+          "end": 4.008
+        },
+        {
+          "text": "jaisa.",
+          "start": 4.008,
+          "end": 4.423
+        }
+      ]
+    },
+    {
+      "id": "SC07",
+      "durationSec": 5.433,
+      "durationInFrames": 163,
+      "words": [
+        {
+          "text": "Royal",
+          "start": 0.23,
+          "end": 0.402
+        },
+        {
+          "text": "Feel",
+          "start": 0.402,
+          "end": 0.573
+        },
+        {
+          "text": "Experience",
+          "start": 0.573,
+          "end": 1.26
+        },
+        {
+          "text": "Centre",
+          "start": 1.26,
+          "end": 1.603
+        },
+        {
+          "text": "aaiye,",
+          "start": 1.603,
+          "end": 1.774
+        },
+        {
+          "text": "S",
+          "start": 1.775,
+          "end": 2.236
+        },
+        {
+          "text": "G",
+          "start": 2.236,
+          "end": 2.408
+        },
+        {
+          "text": "Highway,",
+          "start": 2.408,
+          "end": 2.751
+        },
+        {
+          "text": "Ahmedabad.",
+          "start": 2.751,
+          "end": 3.817
+        },
+        {
+          "text": "Ya",
+          "start": 3.817,
+          "end": 3.989
+        },
+        {
+          "text": "WhatsApp",
+          "start": 3.989,
+          "end": 4.332
+        },
+        {
+          "text": "par",
+          "start": 4.332,
+          "end": 4.504
+        },
+        {
+          "text": "sample",
+          "start": 4.504,
+          "end": 4.847
+        },
+        {
+          "text": "mangwaiye.",
+          "start": 4.847,
+          "end": 5.19
+        }
+      ]
+    }
+  ]
+}
