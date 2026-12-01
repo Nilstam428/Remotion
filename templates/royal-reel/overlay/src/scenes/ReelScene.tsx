@@ -1,7 +1,7 @@
 import React from "react";
 import { AbsoluteFill } from "remotion";
 import { getScene, type SceneId } from "../data/plan";
-import { CaptionBox, ChapterBar, ContentCircle, HookText, IntroCard, LogoBadge, OutroCard, Presenter } from "../components/Royal";
+import { CaptionBox, ChapterBar, ContentCircle, ContentPanel, HookText, IntroCard, LogoBadge, OutroCard, Presenter } from "../components/Royal";
 
 /**
  * Generic royal-reel scene, rendered entirely from the scene's `reel` block in scene-plan.json.
@@ -32,8 +32,10 @@ export const ReelScene: React.FC<{ id: SceneId; absFrame: number }> = ({ id, abs
   }
   return (
     <AbsoluteFill>
-      {reel.presenter ? <Presenter src={reel.presenter.src} side={reel.presenter.side} enter={reel.presenter.enter_frame} /> : null}
-      {reel.content ? <ContentCircle id={id} content={reel.content} /> : null}
+      {reel.presenter && reel.visual_mode !== "cinematic" ? <Presenter src={reel.presenter.src} side={reel.presenter.side} enter={reel.presenter.enter_frame} /> : null}
+      {reel.content ? (!reel.visual_mode || reel.visual_mode === "circle"
+        ? <ContentCircle id={id} content={reel.content} />
+        : <ContentPanel id={id} content={reel.content} mode={reel.visual_mode} />) : null}
       {reel.hook ? <HookText text={reel.hook} /> : null}
       <LogoBadge />
       <ChapterBar absFrame={absFrame} />
