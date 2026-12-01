@@ -29,3 +29,9 @@ Preset workflow details: `templates/<preset>/README.md`.
 
 Every rendered video gets `out/post.md` beside `out/final_video.mp4`: title, description (Hinglish, same claims as the
 voiceover, contact details) and hashtags. It is part of "done", not an extra.
+
+## Production safeguards — required
+
+Read `AGENTS.md` and `docs/production-safeguards.md` at the workspace root. Production runs on the owner's existing local machine; GitHub shares code/context only. Never duplicate the shared asset library or modify hard-linked assets in place.
+
+Use `content/registry.json` for stable content IDs across hooks, posting plans and scripts. Before generating any paid voiceover, finish script, claim, pronunciation and visual-feasibility QA. Obtain explicit approval for one voice generation. Reuse the existing master audio for visual/layout edits. Never automatically regenerate voiceover or retry paid calls after a downstream QA failure; report the blocker and request approval only for an actual narration/voice change. Preserve accepted features and existing projects. Make narrowly scoped patches; avoid rewriting full templates for a visual change. Royal Reel visual modes are scene-level; use editorial by default for new scenes, comparison/cinematic/ui as appropriate, and preserve legacy circle support.
