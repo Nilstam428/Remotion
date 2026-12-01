@@ -2,23 +2,24 @@
 
 ## Phase 1 — foundations
 - Preserve shared Bun dependencies and existing preset contracts.
-- Harden scaffold and asset linking, add shared agent instructions and root documentation.
+- Preserve the local-only hard-link architecture; avoid unnecessary asset portability work. Add shared agent instructions, brand context and root documentation.
 - Test on Windows with local media before merging.
 
 ## Phase 2 — validation
 - Add asset-free scaffold and linker tests (temporary fixtures, traversal, collision, missing folders, repeated links).
 - Validate actual media decoding, nonzero size, exact manifest paths and dynamic staticFile references.
 - Make missing manifests explicit; distinguish code-only checks from asset-dependent render checks.
-- Add CI for code-only checks without client media.
+- Optional code-only checks; local production is the priority, not reproducing assets in CI.
 
 ## Phase 3 — content and brands
-- Use stable campaign/content IDs linking hooks, posting dates, scripts and project IDs.
+- Use the content registry and stable IDs linking hooks, posting dates, scripts and project IDs.
 - Introduce brand configs incrementally; preserve existing Royal Reel defaults.
 - Separate approved visual references, product claims and local asset paths.
-- Add reusable material comparisons, moodboards, UI mockups and transformations where needed; keep existing custom scene registration.
+- Add scene-level layout options while retaining the legacy circle, custom scene registration and existing projects. Expand through targeted reusable components, not template rewrites.
 
 ## Phase 4 — orchestration
-- Validate one idea-to-render slice before expanding.
+- Existing production pipeline is already operational. Improve its stage boundaries rather than replacing it.
+- Gate paid voice generation with pre-voice QA and approval; reuse the approved master audio. Downstream QA must never automatically invoke TTS.
 - Define agent ownership for script, art direction, asset sourcing, audio, motion and QA.
 - Track stage outputs and blockers; do not report renders as successful without checking files.
 - Add performance benchmarks and reviewable handoff notes.
