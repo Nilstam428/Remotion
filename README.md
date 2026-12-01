@@ -2,9 +2,22 @@
 
 A shared Bun/Remotion workspace with reusable presets and individual video projects. Read [CLAUDE.md](CLAUDE.md) and [AGENTS.md](AGENTS.md) before making changes.
 
+## Royal Feel Laminates — client and product context
+
+Royal Feel Laminates is an Ahmedabad-based interior materials brand. Its website acts as a digital showroom for homeowners, architects and interior designers selecting decorative laminates for residential and commercial spaces. Its range also includes plywood for furniture/cabinetry and high-gloss acrylic for kitchen and wardrobe doors.
+
+The laminate catalogue covers 12 finish families, including woodgrain, marble, solid colours, matte and metallic finishes. Collection pages present texture imagery, sheet specifications and application ideas. Buying guides and the room visualizer support material selection. Customers can enquire on WhatsApp using the exact design code, request current price and stock information, order/request physical samples or catalogues, check dealer coverage and visit the Ahmedabad Experience Centre. The website also presents custom print and finish options for professional projects.
+
+Website: https://www.royalfeellaminate.com/
+Reference: previously prepared Royal-Feel-Website-Overview.md (23 November 2026). Verify specific product claims, UI workflows and current availability before publishing.
+
+Creative direction: premium, realistic and minimal; natural Hinglish; use authentic product textures and application screens. Audience: homeowners, interior designers, architects, dealers and furniture professionals. Avoid misleading prices, unsupported durability claims, fake statistics and generic advertisement openings.
+
+Current tracked projects: royal-feel-001 through royal-feel-004. Manestro is not a tracked project in this repository; do not treat Royal Feel defaults as a Manestro brand kit.
+
 ## Local setup
 
-Install Bun, then run `bun install --frozen-lockfile` once at the root. Restore the local asset library under `asset/` separately; media, project assets and renders are intentionally excluded from Git. A code-only clone is not a complete render environment.
+Install Bun, then run `bun install --frozen-lockfile` once at the root. Production is on the owner's existing local computer only. The complete local asset library is already under `asset/`; GitHub is a code/context sharing mechanism, not a portable render environment. Media, voiceovers and renders are deliberately excluded. Do not download, copy, upload or rebuild the owner's existing library.
 
 ## Create a video
 
@@ -16,13 +29,16 @@ bun run check
 bun run dev
 ```
 
-See the selected preset README for its specific story, narration, alignment and rendering workflow. The example asset path requires the corresponding local file. Asset linking preserves existing different files by default; use --replace only for deliberate replacements. Never edit hard-linked files in place.
+See the selected preset README for its specific story, narration, alignment and rendering workflow. The example asset path requires the corresponding local file. Use the existing hard-link workflow; avoid duplicating media. Never edit hard-linked files in place.
 
 ## Layout
 
 - templates/: base and preset overlays, scaffolding and asset linking
 - projects/: individual compositions
 - content/: campaign briefs, hooks and scripts
+- plan/: posting calendar
+- [Content registry](content/registry.json): stable content and hook identifiers
+- [Production safeguards](docs/production-safeguards.md): pre-voice approvals, quota preservation and scoped revisions
 - asset/: local shared media (not tracked)
 - out/: local project deliverables (not tracked)
 
