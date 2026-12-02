@@ -1,0 +1,259 @@
+{
+  "schema_version": 1,
+  "brand": "Royal Feel Laminates",
+  "status": "suggested_not_downloaded",
+  "campaign_reference": "PR #1 / RFL-2026-12-W01",
+  "assets": [
+    {
+      "asset_id": "RFL-AS-001",
+      "category": "texture",
+      "title": "Walnut veneer",
+      "source_url": "https://polyhaven.com/a/walnut_veneer",
+      "download_url": null,
+      "download_method": "provider_page_download_button",
+      "license": "CC0",
+      "license_url": "https://polyhaven.com/license",
+      "suggested_local_path": "asset/textures/reference/walnut-veneer/",
+      "recommended_format": "2K JPG color map; roughness optional",
+      "related_content_ids": [
+        "RFL-W01-D01",
+        "RFL-W01-D03",
+        "RFL-W01-D06"
+      ],
+      "usage_note": "Generic texture, not Royal Feel SKU",
+      "status": "suggested_not_downloaded"
+    },
+    {
+      "asset_id": "RFL-AS-002",
+      "category": "texture",
+      "title": "Natural walnut veneer",
+      "source_url": "https://polyhaven.com/a/natural_walnut_veneer",
+      "download_url": null,
+      "download_method": "provider_page_download_button",
+      "license": "CC0",
+      "license_url": "https://polyhaven.com/license",
+      "suggested_local_path": "asset/textures/reference/natural-walnut-veneer/",
+      "recommended_format": "2K JPG color map",
+      "related_content_ids": [
+        "RFL-W01-D01",
+        "RFL-W01-D03"
+      ],
+      "usage_note": "Comparison prototype only; no quality or price claims",
+      "status": "suggested_not_downloaded"
+    },
+    {
+      "asset_id": "RFL-AS-003",
+      "category": "texture",
+      "title": "Light oak veneer",
+      "source_url": "https://polyhaven.com/a/oak_veneer_02",
+      "download_url": null,
+      "download_method": "provider_page_download_button",
+      "license": "CC0",
+      "license_url": "https://polyhaven.com/license",
+      "suggested_local_path": "asset/textures/reference/light-oak-veneer/",
+      "recommended_format": "2K JPG color map",
+      "related_content_ids": [
+        "RFL-W01-D03",
+        "RFL-W01-D06"
+      ],
+      "usage_note": "Generic texture for same-geometry mockup",
+      "status": "suggested_not_downloaded"
+    },
+    {
+      "asset_id": "RFL-AS-004",
+      "category": "texture",
+      "title": "White marble",
+      "source_url": "https://polyhaven.com/a/white_marble",
+      "download_url": null,
+      "download_method": "provider_page_download_button",
+      "license": "CC0",
+      "license_url": "https://polyhaven.com/license",
+      "suggested_local_path": "asset/textures/reference/white-marble/",
+      "recommended_format": "2K JPG color map",
+      "related_content_ids": [
+        "RFL-W01-D02",
+        "RFL-W01-D06"
+      ],
+      "usage_note": "Generic decorative moodboard",
+      "status": "suggested_not_downloaded"
+    },
+    {
+      "asset_id": "RFL-AS-005",
+      "category": "texture",
+      "title": "Wood 001",
+      "source_url": "https://ambientcg.com/view?id=Wood001",
+      "download_url": "https://ambientcg.com/get?file=Wood001_2K-JPG.zip",
+      "download_method": "provider_direct_link",
+      "license": "CC0",
+      "license_url": "https://docs.ambientcg.com/license/",
+      "suggested_local_path": "asset/textures/reference/wood001/",
+      "recommended_format": "2K JPG ZIP; listed 22 MB",
+      "related_content_ids": [
+        "RFL-W01-D01",
+        "RFL-W01-D02"
+      ],
+      "usage_note": "Direct ZIP link listed by source; binary not tested",
+      "status": "suggested_not_downloaded"
+    },
+    {
+      "asset_id": "RFL-AS-006",
+      "category": "texture",
+      "title": "Wood 093",
+      "source_url": "https://ambientcg.com/view?id=Wood093",
+      "download_url": null,
+      "download_method": "provider_page_download_button",
+      "license": "CC0",
+      "license_url": "https://docs.ambientcg.com/license/",
+      "suggested_local_path": "asset/textures/reference/wood093/",
+      "recommended_format": "1K or 2K JPG ZIP",
+      "related_content_ids": [
+        "RFL-W01-D01",
+        "RFL-W01-D02"
+      ],
+      "usage_note": "Generic wood appearance; not product test evidence",
+      "status": "suggested_not_downloaded"
+    },
+    {
+      "asset_id": "RFL-AS-007",
+      "category": "photo",
+      "title": "Modern kitchen with wooden furniture",
+      "source_url": "https://www.pexels.com/photo/interior-of-modern-kitchen-with-wooden-furniture-7031617/",
+      "download_url": null,
+      "download_method": "provider_page_download_button",
+      "license": "Pexels",
+      "license_url": "https://www.pexels.com/license/",
+      "suggested_local_path": "asset/rooms/reference/kitchen-7031617.jpg",
+      "recommended_format": "Large JPG",
+      "related_content_ids": [
+        "RFL-W01-D01",
+        "RFL-W01-D05"
+      ],
+      "usage_note": "Editorial/cinematic layout placeholder; not client work",
+      "status": "suggested_not_downloaded"
+    },
+    {
+      "asset_id": "RFL-AS-008",
+      "category": "photo",
+      "title": "Bedroom with wooden cupboard",
+      "source_url": "https://www.pexels.com/photo/interior-of-bedroom-with-wooden-cupboard-6296926/",
+      "download_url": null,
+      "download_method": "provider_page_download_button",
+      "license": "Pexels",
+      "license_url": "https://www.pexels.com/license/",
+      "suggested_local_path": "asset/rooms/reference/bedroom-6296926.jpg",
+      "recommended_format": "Large JPG",
+      "related_content_ids": [
+        "RFL-W01-D01",
+        "RFL-W01-D03"
+      ],
+      "usage_note": "Bedroom application context",
+      "status": "suggested_not_downloaded"
+    },
+    {
+      "asset_id": "RFL-AS-009",
+      "category": "photo",
+      "title": "Minimalist wooden wardrobe",
+      "source_url": "https://www.pexels.com/photo/contemporary-minimalist-wooden-wardrobe-in-bedroom-38697208/",
+      "download_url": null,
+      "download_method": "provider_page_download_button",
+      "license": "Pexels",
+      "license_url": "https://www.pexels.com/license/",
+      "suggested_local_path": "asset/rooms/reference/wardrobe-38697208.jpg",
+      "recommended_format": "Large JPG",
+      "related_content_ids": [
+        "RFL-W01-D03"
+      ],
+      "usage_note": "Reference for one consistent wardrobe geometry; do not use unrelated photos as before/after",
+      "status": "suggested_not_downloaded"
+    },
+    {
+      "asset_id": "RFL-AS-010",
+      "category": "video",
+      "title": "Modern wooden kitchen interior",
+      "source_url": "https://www.pexels.com/video/modern-wooden-kitchen-interior-design-36906908/",
+      "download_url": null,
+      "download_method": "provider_page_download_button",
+      "license": "Pexels",
+      "license_url": "https://www.pexels.com/license/",
+      "suggested_local_path": "asset/videos/reference/kitchen-36906908.mp4",
+      "recommended_format": "1080p MP4 if offered",
+      "related_content_ids": [
+        "RFL-W01-D05"
+      ],
+      "usage_note": "Reference/custom scene only; current generic reel visual modes accept stills",
+      "status": "suggested_not_downloaded"
+    },
+    {
+      "asset_id": "RFL-AS-011",
+      "category": "video",
+      "title": "Hands putting ingredients in pan",
+      "source_url": "https://www.pexels.com/video/chef-hands-putting-ingredients-in-pan-5555942/",
+      "download_url": null,
+      "download_method": "provider_page_download_button",
+      "license": "Pexels",
+      "license_url": "https://www.pexels.com/license/",
+      "suggested_local_path": "asset/videos/reference/cooking-5555942.mp4",
+      "recommended_format": "1080p MP4 if offered",
+      "related_content_ids": [
+        "RFL-W01-D05"
+      ],
+      "usage_note": "Faceless cooking B-roll; verify crop and incidental branding",
+      "status": "suggested_not_downloaded"
+    },
+    {
+      "asset_id": "RFL-AS-012",
+      "category": "sfx",
+      "title": "Paper slide",
+      "source_url": "https://mixkit.co/free-sound-effects/paper/",
+      "download_url": null,
+      "download_method": "provider_page_download_button",
+      "license": "Mixkit SFX Free",
+      "license_url": "https://mixkit.co/license/modal/sfxFree/",
+      "suggested_local_path": "asset/sound-effects/reference/paper-slide/",
+      "recommended_format": "Select Paper slide, download original",
+      "related_content_ids": [
+        "RFL-W01-D01",
+        "RFL-W01-D02",
+        "RFL-W01-D07"
+      ],
+      "usage_note": "Category page with named sound and download button",
+      "status": "suggested_not_downloaded"
+    },
+    {
+      "asset_id": "RFL-AS-013",
+      "category": "sfx",
+      "title": "Typewriter soft click",
+      "source_url": "https://mixkit.co/free-sound-effects/click/",
+      "download_url": null,
+      "download_method": "provider_page_download_button",
+      "license": "Mixkit SFX Free",
+      "license_url": "https://mixkit.co/license/modal/sfxFree/",
+      "suggested_local_path": "asset/sound-effects/reference/soft-click/",
+      "recommended_format": "Select Typewriter soft click, download original",
+      "related_content_ids": [
+        "RFL-W01-D04",
+        "RFL-W01-D07"
+      ],
+      "usage_note": "Subtle interface confirmation, not constant clicks",
+      "status": "suggested_not_downloaded"
+    },
+    {
+      "asset_id": "RFL-AS-014",
+      "category": "hdr",
+      "title": "Story Studio 01",
+      "source_url": "https://polyhaven.com/a/story_studio_01",
+      "download_url": null,
+      "download_method": "provider_page_download_button",
+      "license": "CC0",
+      "license_url": "https://polyhaven.com/license",
+      "suggested_local_path": "asset/lighting/reference/story-studio-01/",
+      "recommended_format": "1K/2K HDR if available",
+      "related_content_ids": [
+        "RFL-W01-D03",
+        "RFL-W01-D06"
+      ],
+      "usage_note": "Optional for 3D rendering; not needed for Remotion still-only preview",
+      "status": "suggested_not_downloaded"
+    }
+  ]
+}
