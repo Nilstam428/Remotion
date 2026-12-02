@@ -2,7 +2,7 @@
 
 ## Phase 1 — foundations
 - Preserve shared Bun dependencies and existing preset contracts.
-- Preserve the local-only hard-link architecture; avoid unnecessary asset portability work. Add shared agent instructions, brand context and root documentation.
+- Preserve the local-only hard-link architecture and progressively maintain the shared asset library; avoid unnecessary asset portability work. Add shared agent instructions, brand context and root documentation.
 - Test on Windows with local media before merging.
 
 ## Phase 2 — validation
@@ -13,8 +13,8 @@
 
 ## Phase 3 — content and brands
 - Use the content registry and stable IDs linking hooks, posting dates, scripts and project IDs.
-- Introduce brand configs incrementally; preserve existing Royal Reel defaults.
-- Separate approved visual references, product claims and local asset paths.
+- Focus on Royal Feel; defer Manestro and other brands until explicitly requested. Preserve existing Royal Reel defaults.
+- Separate approved visual references, product claims and local asset paths. Allow shared asset additions, improvements, replacements and cleanup with dependency-aware validation.
 - Add scene-level layout options while retaining the legacy circle, custom scene registration and existing projects. Expand through targeted reusable components, not template rewrites.
 
 ## Phase 4 — orchestration
