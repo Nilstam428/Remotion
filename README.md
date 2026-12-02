@@ -13,11 +13,11 @@ Reference: previously prepared Royal-Feel-Website-Overview.md (23 November 2026)
 
 Creative direction: premium, realistic and minimal; natural Hinglish; use authentic product textures and application screens. Audience: homeowners, interior designers, architects, dealers and furniture professionals. Avoid misleading prices, unsupported durability claims, fake statistics and generic advertisement openings.
 
-Current tracked projects: royal-feel-001 through royal-feel-004. Manestro is not a tracked project in this repository; do not treat Royal Feel defaults as a Manestro brand kit.
+Current tracked projects: royal-feel-001 through royal-feel-004. Current scope is Royal Feel only; additional brands, including Manestro, are deferred.
 
 ## Local setup
 
-Install Bun, then run `bun install --frozen-lockfile` once at the root. Production is on the owner's existing local computer only. The complete local asset library is already under `asset/`; GitHub is a code/context sharing mechanism, not a portable render environment. Media, voiceovers and renders are deliberately excluded. Do not download, copy, upload or rebuild the owner's existing library.
+Install Bun, then run `bun install --frozen-lockfile` once at the root. Production is on the owner's existing local computer only. The complete local asset library is already under `asset/`; GitHub is a code/context sharing mechanism, not a portable render environment. Media, voiceovers and renders are deliberately excluded. Maintain and progressively improve the existing local library; avoid redundant downloads, copies or full rebuilds, and never upload media to Git.
 
 ## Create a video
 
@@ -29,7 +29,7 @@ bun run check
 bun run dev
 ```
 
-See the selected preset README for its specific story, narration, alignment and rendering workflow. The example asset path requires the corresponding local file. Use the existing hard-link workflow; avoid duplicating media. Never edit hard-linked files in place.
+See the selected preset README for its specific story, narration, alignment and rendering workflow. The example asset path requires the corresponding local file. Use the existing hard-link workflow; avoid duplicating media. Shared assets can be added, improved, replaced or removed when needed. Check affected projects and hard-link behavior before making changes; see [shared asset maintenance](docs/production-safeguards.md#shared-asset-maintenance).
 
 ## Layout
 
