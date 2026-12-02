@@ -4,8 +4,8 @@ Read root CLAUDE.md before working. Its shared dependency and asset rules apply 
 
 - Preserve existing compositions and preset interfaces; prefer additive changes.
 - Install dependencies only at the workspace root with Bun. Never install inside a project or template.
-- Production is local-only. Git is for code and context, not media portability. Do not rebuild or duplicate the owner's asset library.
-- Use templates/new-project.ts for scaffolding and templates/use-assets.ts for shared assets. Never modify hard-linked assets in place; create a new per-video asset instead.
+- Production is local-only. Git is for code and context, not media portability. Do not duplicate the owner's asset library unnecessarily; maintain and evolve it as production needs change.
+- Use templates/new-project.ts for scaffolding and templates/use-assets.ts for shared assets. Agents may add, improve, replace, reorganize and remove shared assets as needed. Check dependent projects and hard links first; use a new version for incompatible or project-specific changes, and update/relink affected references when replacing or moving assets. Follow the shared asset maintenance rules in docs/production-safeguards.md.
 - Never commit media, renders, credentials, or local client data. Review git diff before committing.
 - Keep content briefs, story.md, scene-plan.json, narration and timing data, asset-manifest.md and source code consistent.
 - Run the project's bun run check before rendering; missing local assets are blockers, not passing tests.
