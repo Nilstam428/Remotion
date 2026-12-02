@@ -3,7 +3,7 @@
 //   preset: base | social-media | explainer | documentary | promotional | royal-reel
 // Example: bun templates/new-project.ts royal-reel royal-feel-002 "Royal Feel — Kitchen"
 import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
-import { join, sep } from "node:path";
+import { isAbsolute, join, relative, resolve, sep } from "node:path";
 
 const ROOT = join(import.meta.dir, "..");
 const TEMPLATES = join(ROOT, "templates");
@@ -32,13 +32,23 @@ if (!existsSync(join(ROOT, "node_modules", "remotion"))) {
 cpSync(join(TEMPLATES, "base"), dest, { recursive: true, filter: (src) => !skip.some((s) => src.includes(s)) });
 if (preset !== "base") cpSync(join(TEMPLATES, preset, "overlay"), dest, { recursive: true });
 mkdirSync(join(dest, "out"), { recursive: true });
-if (existsSync(join(ROOT, "agents.md"))) cpSync(join(ROOT, "agents.md"), join(dest, "agents.md"));
+mkdirSync(join(dest, "assets"), { recursive: true });
+const agentRules = ["AGENTS.md", "agents.md"].find((name) => existsSync(join(ROOT, name)));
+if (agentRules) cpSync(join(ROOT, agentRules), join(dest, agentRules));
 
 // Presets can list base files they replace or drop in overlay/.remove (one relative path per line).
 const removeList = join(dest, ".remove");
 if (existsSync(removeList)) {
   const rels = readFileSync(removeList, "utf8").split("\n").map((l) => l.trim()).filter((l) => l && !l.startsWith("#"));
-  for (const rel of rels) rmSync(join(dest, rel), { force: true, recursive: true });
+  const paths = rels.map((rel) => {
+    const target = resolve(dest, rel);
+    const within = relative(dest, target);
+    if (!within || within === ".." || within.startsWith(`..${sep}`) || isAbsolute(within)) {
+      throw new Error(`Unsafe .remove entry: ${rel}`);
+    }
+    return target;
+  });
+  for (const target of paths) rmSync(target, { force: true, recursive: true });
   rmSync(removeList, { force: true });
 }
 

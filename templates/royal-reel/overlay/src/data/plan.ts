@@ -37,6 +37,8 @@ export type ReelContent =
 
 export interface ReelBlock {
   layout: "intro" | "main" | "outro";
+  /** Omitted = legacy circle; new scenes may opt into independent visual layouts. */
+  visual_mode?: "circle" | "editorial" | "comparison" | "cinematic" | "ui";
   /** Chapter label (must exist in brand.chapters) — drives the progress bar. */
   chapter?: string;
   /** Headline. Wrap accent words in *asterisks* → gold serif italic. */

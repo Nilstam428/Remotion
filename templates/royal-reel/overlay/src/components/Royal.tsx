@@ -403,6 +403,35 @@ export const ContentCircle: React.FC<{ id: SceneId; content: ReelContent; size?:
   );
 };
 
+/** Opt-in alternatives to ContentCircle. Legacy circle is intentionally unchanged. */
+export const ContentPanel: React.FC<{ id: SceneId; content: ReelContent; mode: "editorial" | "comparison" | "cinematic" | "ui" }> = ({ id, content, mode }) => {
+  const frame = useCurrentFrame();
+  const { width, fps } = useVideoConfig();
+  const s = spring({ frame, fps, config: springs.smooth });
+  if (mode === "cinematic" && content.type === "image") {
+    return <AbsoluteFill style={{ overflow: "hidden" }}>
+      <Img src={src(content.src)} style={{ width: "100%", height: "100%", objectFit: content.fit ?? "cover", scale: 1 + interpolate(frame, [0, 200], [0, 0.035], clamp) }} />
+      <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(248,241,231,0.97) 4%, rgba(248,241,231,0.88) 17%, transparent 33%, transparent 49%, rgba(248,241,231,0.92) 70%, rgba(248,241,231,0.97) 100%)" }} />
+    </AbsoluteFill>;
+  }
+  const panelWidth = Math.min(width - 160, 920);
+  const panelHeight = 660;
+  return <div style={{ position: "absolute", left: (width - panelWidth) / 2, top: layout.contentCenterY - panelHeight / 2, width: panelWidth, height: panelHeight, overflow: "hidden", borderRadius: 22, background: colors.creamDeep, boxShadow: softShadow, opacity: interpolate(s, [0, 0.4], [0, 1], clamp) }}>
+    {mode === "comparison" && content.type === "carousel" && content.items.length === 2 ? (
+      <AbsoluteFill style={{ display: "flex", flexDirection: "row", gap: 8, padding: 8 }}>
+        {content.items.map((it, i) => <div key={i} style={{ flex: 1, minWidth: 0, position: "relative", overflow: "hidden", background: colors.cream }}>
+          <Img src={src(it.src)} style={{ width: "100%", height: "100%", objectFit: it.fit ?? "cover" }} />
+          {it.label ? <div style={{ position: "absolute", bottom: 0, left: 0, right: 0, background: alpha(colors.espresso, 0.83), color: colors.white, fontFamily: fonts.ui, fontSize: 30, fontWeight: 700, textAlign: "center", padding: 18 }}>{it.label}</div> : null}
+        </div>)}
+      </AbsoluteFill>
+    ) : mode === "ui" && content.type === "image" ? (
+      <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", padding: 24 }}>
+        <Img src={src(content.src)} style={{ width: "100%", height: "100%", objectFit: "contain" }} />
+      </AbsoluteFill>
+    ) : <ContentInner id={id} content={content} size={Math.min(panelWidth, panelHeight)} />}
+  </div>;
+};
+
 /* ------------------------------------------------------------------ progress bar */
 
 /** Absolute frame span of every scene in a chapter. */

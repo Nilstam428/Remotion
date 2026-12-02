@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "campaign_id": "RFL-2026-12-W01",
+  "brand_id": "RFL",
+  "timezone": "Asia/Kolkata",
+  "hook_file": "content/hooks/hooks.md",
+  "plan_file": "plan/weekly-posting-plan.md",
+  "script_file": "content/scripts/content-scripts.md",
+  "hooks": [
+    {
+      "hook_id": "RFL-H01",
+      "title": "The Price Mystery",
+      "hook": "Same look. Alag price. Aakhir kyun?"
+    },
+    {
+      "hook_id": "RFL-H02",
+      "title": "The Kitchen Reality Check",
+      "hook": "Kitchen showroom nahi hai. Roz use bhi hoga!"
+    },
+    {
+      "hook_id": "RFL-H03",
+      "title": "The Wardrobe Experiment",
+      "hook": "Furniture same hai. Phir itna expensive kyun lag raha hai?"
+    },
+    {
+      "hook_id": "RFL-H04",
+      "title": "The Finish Battle",
+      "hook": "Matte ya Gloss? Galat nahi, bas alag choice hai."
+    },
+    {
+      "hook_id": "RFL-H05",
+      "title": "The Material Battle",
+      "hook": "Laminate, Veneer, Acrylic. Teeno sundar. Par teeno same nahi."
+    },
+    {
+      "hook_id": "RFL-H06",
+      "title": "The Millimetre Question",
+      "hook": "0.8mm ya 1mm? Sirf number dekh ke mat kharidna."
+    },
+    {
+      "hook_id": "RFL-H07",
+      "title": "The Waterproof Myth",
+      "hook": "Water-resistant likha hai? Waterproof mat samajh lena."
+    },
+    {
+      "hook_id": "RFL-H08",
+      "title": "The Wooden Look",
+      "hook": "Wood jaisa look chahiye? Har baar solid wood zaroori nahi."
+    },
+    {
+      "hook_id": "RFL-H09",
+      "title": "The 2027 Moodboard",
+      "hook": "2027 mein ghar renovate karoge? Single colour se aage socho."
+    },
+    {
+      "hook_id": "RFL-H10",
+      "title": "The Buying Checklist",
+      "hook": "Laminate final kar liya? Ek minute. Ye 3 checks baaki hain."
+    },
+    {
+      "hook_id": "RFL-H11",
+      "title": "The Catalogue Problem",
+      "hook": "Itne saare samples... aur final sirf ek karna hai!"
+    },
+    {
+      "hook_id": "RFL-H12",
+      "title": "The Imagination Gap",
+      "hook": "Chhote se sample se poora room imagine kar loge?"
+    },
+    {
+      "hook_id": "RFL-H13",
+      "title": "The Designer's Secret",
+      "hook": "Aap colour dekhte ho. Designer kuch aur bhi dekhta hai."
+    },
+    {
+      "hook_id": "RFL-H14",
+      "title": "The Premium Illusion",
+      "hook": "Premium dikhne ke liye har cheez expensive hona zaroori hai?"
+    },
+    {
+      "hook_id": "RFL-H15",
+      "title": "The Texture Experience",
+      "hook": "Screen par sundar. Haath mein? Aur bhi interesting."
+    }
+  ],
+  "content": [
+    {
+      "content_id": "RFL-W01-D01",
+      "hook_id": "RFL-H01",
+      "title": "The Price Mystery",
+      "date": "2026-12-01",
+      "format": "reel",
+      "time_ist": "19:00",
+      "duration": "28s",
+      "objective": "Saves",
+      "suggested_visual_mode": "comparison",
+      "project_id": null,
+      "status": "draft",
+      "platforms": [
+        "Instagram",
+        "Facebook"
+      ]
+    },
+    {
+      "content_id": "RFL-W01-D02",
+      "hook_id": "RFL-H13",
+      "title": "The Designer's Secret",
+      "date": "2026-12-02",
+      "format": "carousel",
+      "time_ist": "12:30",
+      "duration": "5 slides",
+      "objective": "Shares",
+      "suggested_visual_mode": "editorial",
+      "project_id": null,
+      "status": "draft",
+      "platforms": [
+        "Instagram",
+        "Facebook",
+        "LinkedIn"
+      ]
+    },
+    {
+      "content_id": "RFL-W01-D03",
+      "hook_id": "RFL-H03",
+      "title": "The Wardrobe Experiment",
+      "date": "2026-12-03",
+      "format": "reel",
+      "time_ist": "19:00",
+      "duration": "24s",
+      "objective": "Comments",
+      "suggested_visual_mode": "cinematic",
+      "project_id": null,
+      "status": "draft",
+      "platforms": [
+        "Instagram",
+        "Facebook"
+      ]
+    },
+    {
+      "content_id": "RFL-W01-D04",
+      "hook_id": "RFL-H12",
+      "title": "The Imagination Gap",
+      "date": "2026-12-04",
+      "format": "reel",
+      "time_ist": "19:00",
+      "duration": "30s",
+      "objective": "Website visits",
+      "suggested_visual_mode": "ui",
+      "project_id": null,
+      "status": "draft",
+      "platforms": [
+        "Instagram",
+        "Facebook",
+        "LinkedIn"
+      ]
+    },
+    {
+      "content_id": "RFL-W01-D05",
+      "hook_id": "RFL-H02",
+      "title": "The Kitchen Reality Check",
+      "date": "2026-12-05",
+      "format": "reel",
+      "time_ist": "11:30",
+      "duration": "28s",
+      "objective": "Saves",
+      "suggested_visual_mode": "editorial",
+      "project_id": null,
+      "status": "draft",
+      "platforms": [
+        "Instagram",
+        "Facebook"
+      ]
+    },
+    {
+      "content_id": "RFL-W01-D06",
+      "hook_id": "RFL-H09",
+      "title": "The 2027 Moodboard",
+      "date": "2026-12-06",
+      "format": "carousel",
+      "time_ist": "18:30",
+      "duration": "5 slides",
+      "objective": "Saves",
+      "suggested_visual_mode": "editorial",
+      "project_id": null,
+      "status": "draft",
+      "platforms": [
+        "Instagram",
+        "Facebook"
+      ]
+    },
+    {
+      "content_id": "RFL-W01-D07",
+      "hook_id": "RFL-H10",
+      "title": "The Buying Checklist",
+      "date": "2026-12-07",
+      "format": "reel",
+      "time_ist": "19:00",
+      "duration": "24s",
+      "objective": "Enquiries",
+      "suggested_visual_mode": "editorial",
+      "project_id": null,
+      "status": "draft",
+      "platforms": [
+        "Instagram",
+        "Facebook"
+      ]
+    }
+  ]
+}

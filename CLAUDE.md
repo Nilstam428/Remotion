@@ -11,7 +11,7 @@
     folder appearing inside a project after a render means that config block is missing; copy it from
     `templates/base/remotion.config.ts`.
 - **Asset library = `asset/`** (brand, rooms, ui, sound-effects, videos, sprites-hd, ...).
-  - NEVER copy library files into a project by hand (no cp/Copy-Item, no re-downloading).
+  - NEVER copy library files into a project by hand (no cp/Copy-Item, no redundant re-downloading).
   - Link exactly the files a scene needs:
     `bun templates/use-assets.ts <project-id> <library-path>[=<dest-path>] ...`
     Hard links: zero extra disk; default destination `assets/lib/<library-path>`.
@@ -29,3 +29,9 @@ Preset workflow details: `templates/<preset>/README.md`.
 
 Every rendered video gets `out/post.md` beside `out/final_video.mp4`: title, description (Hinglish, same claims as the
 voiceover, contact details) and hashtags. It is part of "done", not an extra.
+
+## Production safeguards — required
+
+Read `AGENTS.md` and `docs/production-safeguards.md` at the workspace root. Production runs on the owner's existing local machine; GitHub shares code/context only. Never unnecessarily duplicate the shared asset library. It is a progressive library: agents may add, improve, replace, reorganize and delete assets. Check hard-link relationships and project dependencies before modifying, replacing or removing shared files; use versioned assets for incompatible changes and relink or update references where intended. Follow the shared asset maintenance rules in `docs/production-safeguards.md`.
+
+Use `content/registry.json` for stable content IDs across hooks, posting plans and scripts. Before generating any paid voiceover, finish script, claim, pronunciation and visual-feasibility QA. Obtain explicit approval for one voice generation. Reuse the existing master audio for visual/layout edits. Never automatically regenerate voiceover or retry paid calls after a downstream QA failure; report the blocker and request approval only for an actual narration/voice change. Preserve accepted features and existing projects. Make narrowly scoped patches; avoid rewriting full templates for a visual change. Royal Reel visual modes are scene-level; use editorial by default for new scenes, comparison/cinematic/ui as appropriate, and preserve legacy circle support.

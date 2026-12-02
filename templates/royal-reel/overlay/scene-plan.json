@@ -8,41 +8,58 @@
     "motion_description": "Logo scales in; question words rise in on the spoken words.",
     "on_screen_text": "Your *question* here?",
     "narration": "",
-    "assets": ["images/brand/logo.png"],
+    "assets": [
+      "images/brand/logo.png"
+    ],
     "transition_in": "fade",
     "transition_out": "gold_wipe",
     "vo": null,
     "sfx_cues": [],
-    "captions": { "mode": "on", "hide_words": [] },
+    "captions": {
+      "mode": "on",
+      "hide_words": []
+    },
     "accent": "#C9973A",
     "bg_intensity": 1,
     "tail_frames": 12,
-    "reel": { "layout": "intro", "question": "Your *question* here?", "highlight_words": [] }
+    "reel": {
+      "layout": "intro",
+      "question": "Your *question* here?",
+      "highlight_words": []
+    }
   },
   {
     "scene_id": "SC02",
-    "purpose": "Main beat — hook text, round content, chapter bar, word-by-word caption, presenter",
+    "purpose": "Main beat — editorial material panel, hook, chapter and captions",
     "start_frame": 90,
     "duration_in_frames": 120,
-    "visual_description": "Round content window with a room image; presenter at the bottom.",
-    "motion_description": "Gold ring draws in; hook words rise; presenter rises in.",
+    "visual_description": "Large rectangular editorial content panel.",
+    "motion_description": "Material panel fades in; hook words rise.",
     "on_screen_text": "Hook *text*",
     "narration": "",
-    "assets": ["images/brand/logo.png"],
+    "assets": [
+      "images/brand/logo.png"
+    ],
     "transition_in": "gold_wipe",
     "transition_out": "gold_wipe",
     "vo": null,
     "sfx_cues": [],
-    "captions": { "mode": "on", "hide_words": [] },
+    "captions": {
+      "mode": "on",
+      "hide_words": []
+    },
     "accent": "#C9973A",
     "bg_intensity": 1,
     "reel": {
       "layout": "main",
       "chapter": "HOOK",
       "hook": "Hook *text*",
-      "content": { "type": "logo" },
+      "content": {
+        "type": "logo"
+      },
       "presenter": null,
-      "highlight_words": []
+      "highlight_words": [],
+      "visual_mode": "editorial"
     }
   },
   {
@@ -54,15 +71,23 @@
     "motion_description": "Rows slide in alternately; CTA pops and pulses.",
     "on_screen_text": "",
     "narration": "",
-    "assets": ["images/brand/logo.png"],
+    "assets": [
+      "images/brand/logo.png"
+    ],
     "transition_in": "gold_wipe",
     "transition_out": "none",
     "vo": null,
     "sfx_cues": [],
-    "captions": { "mode": "on", "hide_words": [] },
+    "captions": {
+      "mode": "on",
+      "hide_words": []
+    },
     "accent": "#C9973A",
     "bg_intensity": 1,
     "tail_frames": 60,
-    "reel": { "layout": "outro", "highlight_words": [] }
+    "reel": {
+      "layout": "outro",
+      "highlight_words": []
+    }
   }
 ]
